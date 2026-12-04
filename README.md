@@ -1,13 +1,20 @@
-# attilde
+# attilde.com
 
-Build the static content
+| Mapp | Innehåll |
+|---|---|
+| `website/` | Webbplatsen. Se [website/README.md](website/README.md). |
+| `terraform/` | S3, CloudFront, certifikat och DNS för attilde.com. |
 
-TL;DR
+## Publicera
 
-``` bash
-npm install -g static-i18n
-cd website/
-static-i18n -l sv -i sv -i en www
-cd ../i18n/
-aws s3 sync .  s3://attilde.com --exclude images/.DS_Store --exclude .DS_Store
-````
+Kräver Node och AWS CLI med behörighet till kontot.
+
+```bash
+cd website
+npm run deploy
+```
+
+`deploy` bygger sidan, synkar `dist/` till S3-bucketen `attilde.com` (filer som inte längre finns tas bort)
+och tömmer CloudFront-cachen. Bucketen har versionshantering, så äldre filer går att återställa.
+
+Versionen som låg live före den nya sidan (maj 2026) finns i grenen `live-2026-05`.

@@ -1,0 +1,105 @@
+{
+  "lang": "en",
+  "dir": "en/",
+  "label": "English",
+  "short": "EN",
+  "flag": "flag-gb.svg",
+  "meta": {
+    "title": "Attilde | AI platforms from idea to production",
+    "description": "Attilde is based in Stockholm and works worldwide, providing technology advice, planning and hands-on implementation for AI and cloud."
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "home": "Attilde, home",
+    "backToTop": "Attilde, back to top",
+    "toTop": "Back to top",
+    "mainNav": "Main navigation",
+    "languageNav": "Language"
+  },
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "partners": "Partnerships",
+    "about": "About Attilde"
+  },
+  "hero": {
+    "title": "AI platforms",
+    "titleAccent": "from idea to production.",
+    "text": "Attilde is an independent specialist consultancy in AI and cloud, based in Stockholm and working worldwide. It helps organisations all the way, from choosing technology and planning the work to building, testing and deploying solutions.",
+    "ctaServices": "View services",
+    "ctaProjects": "View projects",
+    "photoAlt": "Waterfront walkway and skyline in Stockholm",
+    "location": "Stockholm, Sweden"
+  },
+  "services": {
+    "title": "Services",
+    "intro": "Attilde advises, plans and builds, from choosing technology to a solution in production. It can help you make a technical decision, support an existing platform or take responsibility for a defined piece of work.",
+    "items": [
+      { "id": "cloud", "title": "Cloud infrastructure", "text": "Cloud environments for developing, testing and running AI and other digital services." },
+      { "id": "devops", "title": "DevOps and operations", "text": "Simpler releases and monitoring that catches problems early." },
+      { "id": "automation", "title": "Automation", "text": "Free up time by automating recurring tasks." }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Selected work in technical decision-making, cloud infrastructure and DevOps.",
+    "valueLabel": "Business value",
+    "items": [
+      {
+        "title": "Setting priorities for a shared platform",
+        "text": "The work brought together the needs of different groups and balanced security, data and delivery requirements when deciding what to do next.",
+        "value": "A shared plan for what to deliver first and which requirements it needed to meet."
+      },
+      {
+        "title": "A shared foundation for cloud environments",
+        "text": "The project established a common architecture for development and production environments, defined permissions and gave teams a way to request new environments.",
+        "value": "Teams can request new environments in a consistent way, with the right permissions from the start."
+      },
+      {
+        "title": "Migrating a shared platform",
+        "text": "The migration included setting up monitoring and preparing the platform for future updates.",
+        "value": "Teams can keep working on a shared platform that can be maintained after the move."
+      },
+      {
+        "title": "Automated testing and release workflows",
+        "text": "The work automated steps that teams could reuse in test and production environments.",
+        "value": "Changes can be released consistently, with less manual preparation."
+      }
+    ],
+    "industries": {
+      "title": "Industry experience",
+      "text": "Attilde’s expertise in cloud platforms, operations and automation applies across industries. These examples come from previous engagements.",
+      "items": ["Legal tech", "Automotive", "Retail", "Digital healthcare", "Aerospace", "Vocational education"]
+    },
+    "tech": {
+      "title": "Selected technical areas",
+      "items": ["Cloud architecture", "AI infrastructure", "AI agents", "Container platforms", "Infrastructure as code", "Automated delivery (CI/CD)", "Operational monitoring"]
+    }
+  },
+  "partners": {
+    "title": "Partnerships",
+    "intro": "Attilde works with other specialists when an engagement calls for additional expertise.",
+    "regent": "Attilde and Regent work together on consulting engagements.",
+    "sarimner": "The partnership focuses on IT education that prepares students in Sweden for work in the industry."
+  },
+  "about": {
+    "eyebrow": "About Attilde",
+    "title": "Mai runs Attilde",
+    "paragraphs": [
+      "Mai is a senior IT consultant who combines advisory work with hands-on engineering, from architecture and planning to building and deploying solutions.",
+      "She has worked in IT since 2017 and has run Attilde since 2022. Before that, she worked across many industries and roles, including production management and design. That gives her a broad understanding of how different organisations work, so clients get more than a typical IT consultant.",
+      "She also has experience teaching and developing hands-on exercises.",
+      "The name Attilde comes from the symbol <code>~</code>, which stands for the user’s home directory on many systems."
+    ],
+    "portraitAlt": "Portrait of Mai",
+    "skylineAlt": "Illustration of the Stockholm skyline"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for has moved or no longer exists.",
+    "link": "Go to the home page"
+  },
+  "footer": {
+    "orgNr": "Company no."
+  }
+}

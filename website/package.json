@@ -1,5 +1,9 @@
 {
-  "dependencies": {
-    "npm": "^8.12.1"
+  "name": "attilde-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "npm run build && aws s3 sync dist s3://attilde.com --delete && aws cloudfront create-invalidation --distribution-id E1K5WTPVGKQQM8 --paths '/*'"
   }
 }

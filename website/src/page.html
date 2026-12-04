@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{meta.description}}">
+  <meta name="theme-color" content="#181714">
+  <title>{{meta.title}}</title>
+{{#each languages}}
+  <link rel="alternate" hreflang="{{lang}}" href="{{root}}{{dir}}">
+{{/each}}
+  <link rel="icon" type="image/svg+xml" href="{{root}}images/favicon.svg">
+  <link rel="stylesheet" href="{{root}}style.css">
+  <script src="{{root}}site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#innehall">{{a11y.skip}}</a>
+
+  <div class="opening" id="start">
+    <div class="header-bar">
+    <header class="site-header frame">
+      <a class="brand" href="#start" aria-label="{{a11y.home}}"><img src="{{root}}images/logo.svg" width="147" height="33" alt="Attilde"></a>
+      <nav class="main-nav" aria-label="{{a11y.mainNav}}">
+        <a href="#tjanster">{{nav.services}}</a>
+        <a href="#projekt">{{nav.projects}}</a>
+        <a href="#samarbeten">{{nav.partners}}</a>
+        <a href="#om">{{nav.about}}</a>
+      </nav>
+      <nav class="language-switch" aria-label="{{a11y.languageNav}}">
+{{#each languages}}
+        <a href="{{root}}{{dir}}index.html" lang="{{lang}}" hreflang="{{lang}}" aria-label="{{label}}"{{{current}}}><img src="{{root}}images/{{flag}}" width="18" height="12" alt="">{{short}}</a>
+{{/each}}
+      </nav>
+    </header>
+    </div>
+
+    <main id="innehall">
+      <section class="hero frame" aria-labelledby="huvudrubrik">
+        <div class="hero-copy">
+          <img class="hero-tilde" src="{{root}}images/tilde.svg" width="56" height="13" alt="">
+          <h1 id="huvudrubrik">{{hero.title}} <em>{{hero.titleAccent}}</em></h1>
+          <p>{{hero.text}}</p>
+          <div class="actions">
+            <a class="button button-main" href="#tjanster">{{hero.ctaServices}}</a>
+            <a class="button button-outline" href="#projekt">{{hero.ctaProjects}}</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="{{root}}images/stockholm.jpg" width="1500" height="1001" alt="{{hero.photoAlt}}" fetchpriority="high">
+          <figcaption><span class="location-dot" aria-hidden="true"></span> {{hero.location}}</figcaption>
+        </figure>
+      </section>
+
+      <section class="services" id="tjanster" aria-labelledby="tjanster-rubrik">
+        <div class="frame section-space">
+          <div class="section-intro">
+            <h2 id="tjanster-rubrik">{{services.title}}</h2>
+            <p>{{services.intro}}</p>
+          </div>
+          <div class="service-grid">
+{{#each services.items}}
+            <article>
+              <span class="service-mark mark-{{id}}" aria-hidden="true"><i></i><i></i><i></i></span>
+              <h3>{{title}}</h3>
+              <p>{{text}}</p>
+            </article>
+{{/each}}
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="projekt" aria-labelledby="projekt-rubrik">
+        <div class="frame section-space">
+          <div class="section-intro project-intro">
+            <div>
+              <h2 id="projekt-rubrik">{{projects.title}}</h2>
+              <p>{{projects.intro}}</p>
+            </div>
+            <img class="project-illustration" src="{{root}}images/dallas.svg" width="435" height="155" alt="" loading="lazy">
+          </div>
+          <div class="project-examples">
+{{#each projects.items}}
+            <article>
+              <h3>{{title}}</h3>
+              <p>{{text}}</p>
+              <p class="project-value"><strong>{{projects.valueLabel}}</strong> {{value}}</p>
+            </article>
+{{/each}}
+          </div>
+          <div class="project-background">
+            <div>
+              <h3>{{projects.industries.title}}</h3>
+              <p>{{projects.industries.text}}</p>
+              <ul>
+{{#each projects.industries.items}}
+                <li>{{.}}</li>
+{{/each}}
+              </ul>
+            </div>
+            <div>
+              <h3>{{projects.tech.title}}</h3>
+              <ul>
+{{#each projects.tech.items}}
+                <li>{{.}}</li>
+{{/each}}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="collaboration" id="samarbeten" aria-labelledby="samarbeten-rubrik">
+        <div class="frame section-space">
+          <div class="section-intro">
+            <h2 id="samarbeten-rubrik">{{partners.title}}</h2>
+            <p>{{partners.intro}}</p>
+          </div>
+          <div class="collaboration-layout">
+            <article class="project-partner">
+              <div class="project-logo">
+                <img src="{{root}}images/regent.webp" width="1536" height="1024" alt="">
+              </div>
+              <h3>Regent Consulting</h3>
+              <p>{{partners.regent}}</p>
+            </article>
+            <article class="project-partner">
+              <a class="project-logo sarimner-logo" href="https://www.sarimner.com/">
+                <img src="{{root}}images/sarimner.png" width="70" height="43" alt="Särimner">
+              </a>
+              <h3>Särimner</h3>
+              <p>{{partners.sarimner}}</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="om" aria-labelledby="om-rubrik">
+        <div class="frame section-space about-layout">
+          <img class="about-portrait" src="{{root}}images/maiyuki.jpg" width="1320" height="769" alt="{{about.portraitAlt}}" loading="lazy">
+          <div class="about-copy">
+            <p class="eyebrow">{{about.eyebrow}}</p>
+            <h2 id="om-rubrik">{{about.title}}</h2>
+{{#each about.paragraphs}}
+            <p>{{{.}}}</p>
+{{/each}}
+            <img class="about-skyline" src="{{root}}images/stockholm.svg" width="674" height="203" alt="{{about.skylineAlt}}" loading="lazy">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="frame footer-layout">
+        <a class="brand" href="#start" aria-label="{{a11y.backToTop}}"><img src="{{root}}images/logo.svg" width="128" height="29" alt="Attilde"></a>
+        <p>Attilde AB <span aria-hidden="true">·</span> Stockholm <span aria-hidden="true">·</span> {{footer.orgNr}} 559382-8964</p>
+      </div>
+    </footer>
+  </div>
+
+  <a class="to-top" href="#start" aria-label="{{a11y.toTop}}">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</body>
+</html>

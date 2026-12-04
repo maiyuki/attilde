@@ -1,0 +1,105 @@
+{
+  "lang": "sv",
+  "dir": "",
+  "label": "Svenska",
+  "short": "SV",
+  "flag": "flag-se.svg",
+  "meta": {
+    "title": "Attilde | Plattformar för AI, från idé till drift",
+    "description": "Attilde arbetar globalt med rådgivning, planering och praktiskt genomförande inom AI och moln, med bas i Stockholm."
+  },
+  "a11y": {
+    "skip": "Till innehållet",
+    "home": "Attilde, startsida",
+    "backToTop": "Attilde, tillbaka till toppen",
+    "toTop": "Till toppen",
+    "mainNav": "Huvudmeny",
+    "languageNav": "Språk"
+  },
+  "nav": {
+    "services": "Tjänster",
+    "projects": "Projekt",
+    "partners": "Samarbeten",
+    "about": "Om Attilde"
+  },
+  "hero": {
+    "title": "Plattformar för AI",
+    "titleAccent": "från idé till drift.",
+    "text": "Attilde är ett självständigt specialistbolag inom AI och moln, med bas i Stockholm och uppdrag globalt. Bolaget hjälper organisationer hela vägen, från teknikval och planering till att bygga, testa och driftsätta lösningar.",
+    "ctaServices": "Se tjänster",
+    "ctaProjects": "Se projekt",
+    "photoAlt": "Gångstråk och stadssiluett vid vattnet i Stockholm",
+    "location": "Stockholm, Sverige"
+  },
+  "services": {
+    "title": "Tjänster",
+    "intro": "Attilde ger råd, planerar och bygger, från val av teknik till lösning i drift. Bolaget kan hjälpa inför ett beslut, förstärka arbetet i en befintlig miljö eller ta ansvar för en avgränsad leverans.",
+    "items": [
+      { "id": "cloud", "title": "Molninfrastruktur", "text": "Molnmiljöer för att utveckla, testa och köra AI och andra digitala tjänster." },
+      { "id": "devops", "title": "DevOps och drift", "text": "Enklare lanseringar och övervakning som hittar fel i tid." },
+      { "id": "automation", "title": "Automation", "text": "Frigöra tid genom att automatisera återkommande moment." }
+    ]
+  },
+  "projects": {
+    "title": "Projekt",
+    "intro": "Ett urval av arbete med tekniska beslut, molninfrastruktur och DevOps.",
+    "valueLabel": "Värde för verksamheten",
+    "items": [
+      {
+        "title": "Prioritering av en gemensam plattform",
+        "text": "Arbetet omfattade att samla behov från olika grupper och väga samman krav på säkerhet, data och leveranser när nästa steg skulle beslutas.",
+        "value": "En gemensam plan för vad som skulle levereras först och vilka krav leveransen behövde möta."
+      },
+      {
+        "title": "Gemensam grund för molnmiljöer",
+        "text": "Projektet omfattade en gemensam arkitektur för utvecklings- och driftmiljöer, behörigheter och ett sätt för teamen att beställa nya miljöer.",
+        "value": "Nya miljöer kan beställas på samma sätt, med rätt behörigheter från start."
+      },
+      {
+        "title": "Flytt av en gemensam plattform",
+        "text": "I flytten ingick att sätta upp övervakning och förbereda plattformen för kommande uppdateringar.",
+        "value": "Arbetet kan fortsätta på en gemensam plattform som går att underhålla efter flytten."
+      },
+      {
+        "title": "Automatiserade flöden för test och lansering",
+        "text": "Arbetet omfattade automatiserade steg som teamen kunde återanvända i test- och driftmiljöer.",
+        "value": "Ändringar kan lanseras på samma sätt varje gång, med färre manuella förberedelser."
+      }
+    ],
+    "industries": {
+      "title": "Branscherfarenhet",
+      "text": "Attildes kompetens inom molnplattformar, drift och automation kan användas i alla branscher. Exemplen nedan kommer från tidigare uppdrag.",
+      "items": ["Juridisk teknik", "Fordonsindustri", "Detaljhandel", "Digital vård", "Flyg- och rymdteknik", "Yrkesutbildning"]
+    },
+    "tech": {
+      "title": "Urval av teknikområden",
+      "items": ["Molnarkitektur", "AI-infrastruktur", "AI-agenter", "Containerplattformar", "Infrastruktur som kod", "Automatiserade leveranser (CI/CD)", "Driftövervakning"]
+    }
+  },
+  "partners": {
+    "title": "Samarbeten",
+    "intro": "Attilde samarbetar med andra specialister när uppdraget behöver kompletterande kompetens.",
+    "regent": "Attilde och Regent samarbetar kring konsultuppdrag.",
+    "sarimner": "Samarbetet fokuserar på IT-utbildning som förbereder studerande i Sverige för arbete i branschen."
+  },
+  "about": {
+    "eyebrow": "Om Attilde",
+    "title": "Mai driver Attilde",
+    "paragraphs": [
+      "Mai är senior IT-konsult och kombinerar rådgivning med eget tekniskt arbete, från arkitektur och planering till att bygga och driftsätta lösningar.",
+      "Hon har arbetat med IT sedan 2017 och driver Attilde sedan 2022. Innan dess arbetade hon i många olika branscher och yrken, bland annat med produktionsledning och design. Det ger henne en bred förståelse för hur olika verksamheter fungerar, och kunderna får mer än en typisk IT-konsult.",
+      "Hon har också erfarenhet av att undervisa och ta fram praktiska övningar.",
+      "Namnet Attilde kommer från tecknet <code>~</code>, som i många datorsystem står för användarens hemmapp."
+    ],
+    "portraitAlt": "Porträtt av Mai",
+    "skylineAlt": "Illustration av Stockholms stadssiluett"
+  },
+  "notFound": {
+    "title": "Sidan finns inte",
+    "text": "Sidan du letar efter har flyttats eller tagits bort.",
+    "link": "Till startsidan"
+  },
+  "footer": {
+    "orgNr": "Org.nr"
+  }
+}

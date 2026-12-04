@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#181714">
+  <title>404 | Attilde</title>
+  <link rel="icon" type="image/svg+xml" href="{{root}}images/favicon.svg">
+  <link rel="stylesheet" href="{{root}}style.css">
+</head>
+<body>
+  <div class="opening not-found">
+    <header class="site-header frame">
+      <a class="brand" href="{{root}}" aria-label="Attilde"><img src="{{root}}images/logo.svg" width="147" height="33" alt="Attilde"></a>
+    </header>
+    <main class="frame not-found-body">
+      <img class="hero-tilde" src="{{root}}images/tilde.svg" width="56" height="13" alt="">
+{{#each locales}}
+      <section lang="{{lang}}">
+        <h1>{{notFound.title}}</h1>
+        <p>{{notFound.text}}</p>
+        <a class="button button-main" href="{{root}}{{dir}}">{{notFound.link}}</a>
+      </section>
+{{/each}}
+    </main>
+  </div>
+</body>
+</html>
