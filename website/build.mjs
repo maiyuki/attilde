@@ -9,6 +9,7 @@
 //   {{root}}           relative path from the page to the site root
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync, cpSync } from "node:fs";
 import { join } from "node:path";
+import { createHash } from "node:crypto";
 
 const SRC = "src";
 const OUT = "dist";
@@ -55,6 +56,16 @@ function render(tpl, stack) {
     .replace(/\{\{([\w.]+)\}\}/g, (_, path) => escape(lookup(stack, path)));
 }
 
+// Adds ?v=<content hash> to every local asset link, so browsers never mix old and new files.
+const versions = new Map();
+const version = (file) => {
+  if (!versions.has(file)) versions.set(file, createHash("sha256").update(readFileSync(join(SRC, file))).digest("hex").slice(0, 8));
+  return versions.get(file);
+};
+const withVersions = (html) =>
+  html.replace(/(src|href)="((?:\.\.?\/|\/)*)(images\/[^"?#]+|style\.css|site\.js)"/g,
+    (_, attr, prefix, file) => `${attr}="${prefix}${file}?v=${version(file)}"`);
+
 rmSync(OUT, { recursive: true, force: true });
 cpSync(join(SRC, "images"), join(OUT, "images"), { recursive: true, filter: (p) => !p.endsWith(".DS_Store") });
 for (const file of ["style.css", "site.js"]) cpSync(join(SRC, file), join(OUT, file));
@@ -65,12 +76,12 @@ for (const locale of locales) {
     lang, dir, label, short, flag,
     current: lang === locale.lang ? ' aria-current="page"' : "",
   }));
-  const html = render(template, [{ ...locale, root, languages }]);
+  const html = withVersions(render(template, [{ ...locale, root, languages }]));
   mkdirSync(join(OUT, locale.dir), { recursive: true });
   writeFileSync(join(OUT, locale.dir, "index.html"), html);
   console.log(`built ${join(OUT, locale.dir, "index.html")}`);
 }
 
 // CloudFront serves /404.html for any missing path, so it uses absolute paths and shows every language.
-writeFileSync(join(OUT, "404.html"), render(readFileSync(join(SRC, "404.html"), "utf8"), [{ root: "/", locales }]));
+writeFileSync(join(OUT, "404.html"), withVersions(render(readFileSync(join(SRC, "404.html"), "utf8"), [{ root: "/", locales }])));
 console.log(`built ${join(OUT, "404.html")}`);
