@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
@@ -14,7 +15,9 @@
     <link rel="icon" type="image/png" href="../images/tilde_favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100;1,200;1,300;1,400;1,500&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100;1,200;1,300;1,400;1,500&display=swap"
+        rel="stylesheet">
     <script src="https://kit.fontawesome.com/96c515d318.js" crossorigin="anonymous"></script>
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YZ9GSELM03"></script>
@@ -24,6 +27,61 @@
         gtag('js', new Date());
 
         gtag('config', 'G-YZ9GSELM03');
+
+        // type write
+        let TxtType = function (el, toRotate, period) {
+            this.toRotate = toRotate;
+            this.el = el;
+            this.loopNum = 0;
+            this.period = parseInt(period, 10) || 2000;
+            this.txt = "";
+            this.tick();
+            this.isDeleting = false;
+        };
+
+        TxtType.prototype.tick = function () {
+            let i = this.loopNum % this.toRotate.length;
+            let fullTxt = this.toRotate[i];
+
+            if (this.isDeleting) {
+                this.txt = fullTxt.substring(0, this.txt.length - 1);
+            } else {
+                this.txt = fullTxt.substring(0, this.txt.length + 1);
+            }
+
+            this.el.innerHTML = `<span class="wrap">${this.txt}</span>`;
+
+            let that = this;
+            let delta = 100 - Math.random() * 100;
+            if (this.isDeleting) {
+                delta /= 4;
+            }
+
+            if (!this.isDeleting && this.txt === fullTxt) {
+                delta = this.period;
+                this.isDeleting = true;
+            } else if (this.isDeleting && this.txt === "") {
+                this.isDeleting = false;
+                this.loopNum++;
+                delta = 1000 / 60;
+            }
+
+            setTimeout(() => {
+                that.tick();
+            }, delta);
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            let elements = document.getElementsByClassName('typewrite');
+            for (let i = 0; i < elements.length; i++) {
+                let toRotate = elements[i].dataset.type;
+                let period = elements[i].dataset.period;
+
+                if (toRotate) {
+                    new TxtType(elements[i], JSON.parse(toRotate), period);
+                }
+            }
+        });
     </script>
     <script src="../js/app.js"></script>
 </head>
@@ -31,17 +89,21 @@
 <body>
     <header>
         <section class="header" id="header">
-            <div class="text-box">
+            <div class="header-text-box">
                 <a class="logo" href="index.html"><img src="../images/attilde_logo_white.svg" alt="attilde_logo"></a>
                 <h3>IT Consulting Firm</h3>
-                <div class="icon">
-                    <img src="../images/attilde_icon.svg" alt="attilde_icon.svg">
-                </div>
-                <!-- <a class="hero-btn" href="mailto:hello@attilde.com">hello@attilde.com</a> -->
+                <p class="header-text">
+                    &nbsp<span class="typewrite" data-period="2000"
+                        data-type='[ "You found your way here. Welcome!", "If you are looking for skills in Cloud and DevOps, you have come to the right place." ]'>
+                        <span class="wrap"></span>
+                    </span>
+                </p>
+                <a class="hero-btn" href="mailto:hello@attilde.com">hello@attilde.com</a>
 
             </div>
         </section>
     </header>
+
     <section class="menu" id="menu">
         <nav>
             <p></p>
@@ -50,7 +112,7 @@
                 <ul>
                     <li><a href="#header" class="scroll">HOME</a></li>
                     <li><a href="#service" class="scroll">SERVICES</a></li>
-                    <!-- <li><a href="#certificate" class="scroll" data-t="menu.certificate"></a></li> -->
+                    <li><a href="#certificate" class="scroll">CERTIFICATIONS</a></li>
                     <li><a href="#about" class="scroll">ABOUT ATTILDE</a></li>
                     <li><a href="#contact" class="scroll">CONTACT</a></li>
                 </ul>
@@ -59,121 +121,147 @@
             <i class="fa-solid fa-bars" onclick="showMenu()"></i>
         </nav>
     </section>
+
     <section class="service" id="service">
         <div class="icon">
             <img src="../images/attilde_icon.svg" alt="attilde_icon.svg">
         </div>
         <h4>Services</h4>
         <div class="icon-2">
-            <img src="../images/tilde_icon.svg" alt="attilde_icon.svg">
-        </div>
-        <div class="row-text-wide">
-            <p>Attilde is an IT consulting company that works with automation, Cloud infrastructure, and DevOps. Do you need reinforcement in these areas in your organization?</p>
-
-            <p>Send us an <a href='mailto:hello@attilde.com' style='color: #C69C6D; text-decoration: none;'>e-mail</a> and we can have a conversation.</p>
+            <img src="../images/tilde_icon_2.svg" alt="attilde_icon.svg">
         </div>
         <div class="row">
             <div class="service-col-3">
                 <h3>Automation</h3>
-                <p>Repetitive processes and provisioning are some of the processes that we are happy to automate to help dev and ops perform their work autonomously and efficiently. We use Infrastructure as Code and Configuration Management tools to achieve the desired state of an environment.</p>
-                <p></p>
+                <p>Repetitive processes and provisioning are some of the processes that we are happy to automate to help
+                    dev and ops perform their work autonomously and efficiently. We use Infrastructure as Code and
+                    Configuration Management tools to achieve the desired state of an environment.</p>
             </div>
             <div class="service-col-3">
-                <h3>Cloud Infrastructure</h3>
-                <p>Cloud technology has opened up the possibility for companies and organizations to quickly distribute their services and scale their operations. With our expertise in Cloud, we can help our customers build a competitive platform. AWS and Openstack are the clouds we work mainly in.</p>
+                <h3>Cloud infrastructure</h3>
+                <p>Cloud technology has opened up the possibility for companies and organizations to quickly distribute
+                    their services and scale their operations. With our expertise in Cloud, we can help our customers
+                    build a competitive platform. AWS and Openstack are mainly the clouds we work with.</p>
             </div>
             <div class="service-col-3">
                 <h3>DevOps</h3>
-                <p>In a fast-growing and fast-changing IT society, collaborations between tech teams are needed more than ever. We at Attilde work with DevOps and in a DevOps culture. We collaborate with different teams where the focus is on supporting development, sharing knowledge, and creating a good developer experience between devs and ops.</p>
+                <p>In a fast-growing and fast-changing IT society, collaboration between tech teams is needed more than
+                    ever. Attilde has broad competence in DevOps tooling and working towards a DevOps culture.
+                    Collaborate with different teams, support development, share knowledge and create a good developer
+                    experience between devs and ops.</p>
             </div>
         </div>
     </section>
 
-    <!-- <section class="certificate" id="certificate">
-        <h4 data-t="certificate.title"></h4>
-        <div class="icon-2">
-            <img src="images/tilde_icon.svg" alt="attilde_icon.svg">
-        </div>
-        <div class="row-text-wide">
-            <p data-t="certificate.text"></p>
-        </div>
-        <div class="certs">
-            <img src="images/aws_devops_cert.png" alt="aws_devops_cert">
-            <img src="images/kubernetes_cka.png" alt="kubernetes_cka_cert">
-        </div>
-    </section> -->
+    <section class="stockholm" id="stockholm">
+        <img src="../images/stockholm.svg" alt="stockholm">
+    </section>
 
     <section class="about" id="about">
         <div class="icon">
-            <img src="../images/attilde_icon.svg" alt="attilde_icon.svg">
+            <img src="../images/attilde_icon_b.svg" alt="attilde_icon_b.svg">
         </div>
         <h4>About Attilde</h4>
         <div class="icon-2">
-            <img src="../images/tilde_icon.svg" alt="attilde_icon.svg">
+            <img src="../images/tilde_icon_2.svg" alt="attilde_icon.svg">
         </div>
-        <div class="row">
-            <div class="col-2">
-                <h4>The company</h4>
-                <p>Attilde is an IT consulting company that works with Automation, Cloud Infrastructure, and DevOps. We help our customers to build and operate environments on the modern platforms and work to adopt DevOps methodology where dev and ops work together to achieve an understanding and shared responsibility and ownership.</p>
-
-                <p>We want to help companies build a stable and scalable platform with modern technology. Thus, we attend trainings on a regular basis and visit events and summits to be up to date with trends and technologies.</p>
+        <div class="about-col-1">
+            <h3>IT consulting in Stockholm and globally</h3>
+            <br>
+            <p>Attilde is an IT consulting company with a focus on Cloud infrastructure and DevOps where automation
+                plays an important role in the work. We help our customers build and operate environments in the modern
+                platforms and work to adopt the DevOps work methodology where dev and ops collaborate to achieve an
+                understanding, share responsibility and ownership. As we see the increasing need of such competence in
+                Swedish organizations but also around the world, we want to be there and assist with our knowledge to
+                together build a continuous improvement, more stable and scalable IT environment and culture. </p>
+            <br>
+            <p>Attilde was founded with the purpose to assist with our skills where we are needed. In addition to
+                consulting, we attend training courses, visit events and summits to stay up-to-date with trends and keep
+                our knowledge up-to-date.</p>
+            <br>
+            <p><i>What does Attilde mean?</i> For those of you who spend a lot of your time in Linux, you may have
+                already figured out what Attilde means. A place where you spend the majority of your time when you open
+                your eyes in the morning or when you open up your laptop and start your Linux terminal. A place you feel
+                at home, a base to start from.</p>
+            <img src="../images/dallas.svg" alt="dallas.svg">
+        </div>
+        <div class="about-col-1-1">
+            <div class="about-col-2">
+                <h3>Collaborations and competence</h3>
+                <p>Attilde has a broad knowledge base in IT and is working with three branches in the platform area -
+                    Cloud, DevOps and automation. We are used to work agil and adapt when it does not fit. In addition
+                    to solving the practical problems, we work to identify improvements and what gives value to the
+                    organization.</p>
+                <br>
+                <p>We cooperate with other businesses such as other consulting companies, consulting broker or smaller
+                    companies that need our expertise. A collaboration with Attilde should feel secure where we have a
+                    mutual dialogue and both parties should feel satisfied.</p>
+                <br>
+                <p>Attilde has education and learning as a branch in which we are engaged in. We have collaborations
+                    with talented IT teachers to educate IT students and prepare them for work life. If you are
+                    interested in recruting graduated for your team or if are interested in trainings in the areas of
+                    systems, Cloud and Linux, please drop us a message</p>
             </div>
-            <div class="col-2 about-col-2-img">
-                <img src="../images/stockholm.jpg" alt="Stockholm">
-                <div class="about-img-layer">
-                    <h4>Hello World!</h4>
+            <div class="about-col-2" id="certificate">
+                <div class="cert-row">
+                    <div class="about-col-2-2">
+                        <h4 style="font-size: 20px; text-align: left;">Certification</h4>
+                        <p>IT certifications are issued by organizations and institutions to individuals who have
+                            demonstrated a certain level of knowledge and expertise in a specific area of information
+                            technology. The main reason IT certifications exist is to provide proof to a person's skills
+                            and knowledge in the specific area.</p>
+                        <p>Attilde certifed in AWS Developer Associate in 2018 and has certification in Kubernetes
+                            Administrator (CKA) since 2026.</p>
+                    </div>
+                    <div class="about-col-2-2">
+                        <img src="../images/kubernetes_cka.png" alt="kubernetes_cka.png">
+                        <img src="images/aws.png" alt="aws.png">
+                    </div>
                 </div>
             </div>
-    </div></section>
-
-    <section class="contact" id="contact">
-        <div class="row">
-            <div class="col-2">
-                <h4>Consultant for your team</h4>
-                <p>We work with longer assignments but also shorter assignments. We work both on-site and remotely and are mainly located in central parts of Stockholm and Solna.</p>
-            </div>
-            <div class="col-2">
-                <h4>Collaboration with Attilde</h4>
-                <p>We collaborate with other actors. It can be other consulting companies or smaller companies that need our expertise. A collaboration with Attilde is a collaboration where we have a mutual dialogue and both parties should feel satisfied. We believe in collaboration between people and that we can achieve better and faster results by working together.</p>
-            </div>
         </div>
-        <!-- <div class="contact-btn">
-            <a class="hero-btn" href="mailto:">hello@attilde.com</a>
-        </div> -->
     </section>
 
-    <section class="banner" id="banner">
-        <p>Thoughts or questions? Send us an <a href='mailto:hello@attilde.com'>e-mail</a>!</p>
+    <section class="contact" id="contact">
+        <div class="icon">
+            <img src="../images/attilde_icon.svg" alt="attilde_icon.svg">
+        </div>
+        <h4>Contact</h4>
+        <div class="icon-2">
+            <img src="../images/tilde_icon_2.svg" alt="attilde_icon.svg">
+        </div>
+        <div class="contact-col-1">
+            <h3>Questions? An email away.</h3>
+            <p>Do you have questions and concerns about the services offered? Other questions such as potential
+                collaborations or similar? Attilde is an email away.</p>
+            <br>
+            <p>
+                <i>Kind regards, <br> Attilde</i>
+            </p>
+            <br>
+        </div>
+        <a class="hero-btn" href="mailto:hello@attilde.com">hello@attilde.com</a>
     </section>
 
     <section class="footer" id="footer">
-        <div class="row">
+        <div class="footer-row">
             <div class="footer-col-4">
                 <a class="logo-footer" href="index.html"><img src="../images/attilde_logo_white.svg" alt="Attilde"></a>
                 <br>
-                <dvi class="social-media-icons">
-                    <a href="https://www.facebook.com/attilde">
-                        <i class="fa-brands fa-facebook"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/company/attilde">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                    <a href="https://www.instagram.com/at.tilde/">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-                    <!-- <a href="https://www.facebook.com/attilde">
-                        <i class="fa-brands fa-github"></i>
-                    </a> -->
-                    <br>
-                    <br>
-                    <a href="https://www.attilde.com/">SV /</a> <a href="https://www.attilde.com/en">EN</a>
-
-                </dvi>
-
+                <a href="https://www.attilde.com/">SV /</a> <a href="https://www.attilde.com/en">EN</a>
             </div>
             <div class="footer-col-4">
                 <h4>Contact</h4>
-                <p> <a href="mailto:hello@attilde.com">hello@attilde.com</a></p>
+                <p>
+                <div class="social-media-icons">
+                    <a href="mailto:hello@attilde.com">
+                        <i class="social-media fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/attilde">
+                        <i class="social-media fa-brands fa-linkedin"></i>
+                    </a>
+                </div>
+                </p>
             </div>
             <div class="footer-col-4">
                 <h4>Attilde AB</h4>
@@ -181,11 +269,12 @@
             </div>
             <div class="footer-col-4">
                 <h4>Postal address</h4>
-                <p> Norrbackagatan 25B, <br> 113 34 Stockholm, SE</p>
+                <p>Norrbackagatan 25B, <br> 113 34 Stockholm, SE</p>
             </div>
-    </div></section>
+        </div>
+    </section>
     <section class="rights" id="rights">
-        <p>attilde.com © 2022 | <a href="cookies.html">Cookies</a></p>
+        <p>attilde.com © 2026 | <a href="cookies.html">Cookies</a></p>
     </section>
 
     <!-- Message -->
@@ -198,14 +287,12 @@
 
     <div class="container">
         <div class="cookie-popup cookie-popup--short cookie-popup--dark">
-
-            <div>We have cookies! For more info about our cookies find them here => <a href='https://attilde.com/cookies.htm'>Use of cookies </a>.</div>
+            <div>We have cookies! You can find more information about our cookies here => <a
+                    href='https://attilde.com/cookies.html'>Use of cookies </a>.</div>
             <div class="cookie-popup-actions">
                 <button>OK</button>
             </div>
-
         </div>
-
     </div>
 
     <!-- JavaScript for toggle menu and scroll-->
@@ -221,20 +308,6 @@
                 navbar.classList.remove("sticky");
             }
         }
-
-
-        // window.onscroll = function () { myFunction() };
-
-        // var navbar = document.getElementById("navbar");
-        // var sticky = navbar.offsetTop;
-
-        // function myFunction() {
-        //     if (window.pageYOffset >= sticky) {
-        //         navbar.classList.add("sticky")
-        //     } else {
-        //         navbar.classList.remove("sticky");
-        //     }
-        // }
 
         var navbar = document.getElementById("navbar");
         function showMenu() {
@@ -272,17 +345,18 @@
         }
 
 
-        /* popup button hanler */
+        /* popup button handler */
         on('.cookie-popup button', 'click', () => {
             el('.cookie-popup').classList.add('cookie-popup--accepted');
             document.cookie = `cookie-accepted=true`
         });
 
-        /* popup init hanler */
+        /* popup init handler */
         if (cookie('cookie-accepted') !== "true") {
             el('.cookie-popup').classList.add('cookie-popup--not-accepted');
         }
     </script>
+    </div>
 </body>
 
 </html>

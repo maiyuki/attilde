@@ -1,7 +1,7 @@
 {
     "header": {
         "language": "sv",
-        "slogan": "IT konsultfirma"
+        "slogan": "IT konsulting"
     },
     "menu": {
         "header": "HEM",
@@ -12,11 +12,9 @@
     },
     "service": {
         "title": "Tjänster",
-        "text": "Attilde är ett IT-konsultföretag som arbetar inom automation, Cloud infrastruktur och DevOps. Behöver ni förstärkning inom dessa områden i er organisation?",
-        "text-mail": "Skicka oss ett <a href='mailto:hello@attilde.com' style='color: #C69C6D; text-decoration: none;'>mail</a> så kan vi ta ett samtal.",
         "automation": {
             "title": "Automation",
-            "text": "Repetitiva processer och provisionering är några av de processer som vi gärna automatiserar för att hjälpa dev och ops utföra sina arbeta autonoma och effektivt. Vi använder oss av Infrastructure as Code och Configuration Management tools för att uppnå en idempotent miljö."
+            "text": "Repetitiva processer och provisionering i plattformen är några av de processer som vi gärna automatiserar för att hjälpa dev och ops utföra sina arbeta autonoma och effektivt. Vi använder oss av Infrastructure as Code och Configuration Management tools för att uppnå en idempotent miljö."
         },
         "cloudinfra": {
             "title": "Cloud infrastruktur",
@@ -24,46 +22,45 @@
         },
         "devops": {
             "title": "DevOps",
-            "text": "I en snabbväxande och snabbväxlande IT samhälle behövs samarbeten mer än någonsin mellan tech teams. Vi på Attilde arbetar med DevOps och i en DevOps kultur. Vi kollaborera med olika teams där fokus är att supportera utvecklingen, dela kunskaper och skapa en bra utvecklarupplevelse mellan devs och ops."
+            "text": "I en snabbväxande och snabbväxlande IT-samhälle behövs samarbeten mer än någonsin mellan tech teams. Attilde har bred kompetens inom DevOps tooling och arbetar med strävan mot en DevOps-kultur. Kollaborera med olika teams, supportera utvecklingen, dela kunskaper och skapa en bra utvecklarupplevelse mellan devs och ops."
         }
-    },
-    "certificate": {
-        "title": "Certifieringar",
-        "text": "Teknologier utvecklas varje dag och därmed går vi regelbundet på utbildningar och konferenser att kunna förse våra kunder med rätt kompentens."
     },
     "about": {
         "title": "Om Attilde",
-        "company": {
-            "title": "Företaget",
-            "text": "Attilde är ett IT-konsultbolag med fokus på automation, Cloud infrastruktur och DevOps. Vi hjälper våra kunder att bygga och drifta miljöer i de moderna plattformarna samt arbetar med att anamma DevOps arbetsmetodiken där dev och ops samarbeta för att uppnå en förståelse och gemensamt ansvar och ägandeskap.",
-            "text-2": "Attilde bildades i syfte att vara där vi behövs. Vi vill hjälpa företag att bygga en stabil och skalbar plattform med modern teknik. Därmed vidareutbildar vi oss med jämna mellanrum, besöker events och summits för att vara ajour med trender."
+        "about-1": {
+            "title": "IT-konsulting i Stockholm och globalt",
+            "text-1": "Attilde är ett IT-konsultbolag med fokus på Cloud infrastruktur och DevOps där automation spelar en viktig roll i arbetet. Vi hjälper våra kunder att bygga och drifta miljöer i de moderna plattformarna samt arbetar med att anamma DevOps arbetsmetodiken där dev och ops samarbeta för att uppnå en förståelse och gemensamt ansvar och ägandeskap. Då vi ser behovet ökar i Svenska företag och organisationer men även runtom i världen vill vi vara där och bistå med våra kunskaper för att tillsammans bygga en kontinuerlig förbättring, stabilare och skalbar IT miljö och kultur.",
+            "text-2": "Attilde bildades i syfte att kunna bistå med våra kunskaper där vi behövs. Förutom konsulting utbildar vi oss regelbundet, besöker events och summits för att vara ajour med trender och hålla kunskaper moderna.",
+            "text-3": "<i>Vad betyder Attilde?</i> För er som spendera mycket av er tid i Linux kanske redan ha listat ut vad Attilde innebär. En plats där man majoriteten av sin tid hamnar när man öppna upp sina ögon på morgonen eller startar sin Linux terminal. En plats man känner sig hemma, en bas att börja från."
+        },
+        "about-2": {
+            "title": "Samarbeten och kompetens",
+            "text-1": "Attilde har en bred kunskapbas inom IT och står på tre ben inom området plattform - Cloud, DevOps och automation. Attilde arbetar gärna agilt men anpassar oss när det inte passar. Förutom att lösa de praktiska problemen arbetar vi med att identifiera förbättringar och det som get värde för organisationen.",
+            "text-2": "Vi samarbetar med andra aktörer. Det kan vara andra konsultbolag, förmedlare eller mindre bolag som är i behov av vår kompetens. Ett samarbete med Attilde ska kännas tryggt där vi har en ömsesidig dialog och båda parter ska känna sig nöjda.",
+            "text-3": "Attilde har utbildning och lärande som en gren där vi engagera oss i. Därav är det möjligt att springa på oss i en kurs eller eller kanske utbildningsprogram i Sverige. Vi har samarbeten med duktiga IT-lärare och har ni intressen för att hitta nyexaminerade kandidater från yrkesutbildningar till ert team eller är intresserad av utbildning inom områden system, Cloud och Linux är det bara att höra av er."
         }
+    },
+    "certificate": {
+        "title": "Certifiering",
+        "text-1": "IT-certifieringar delas ut av organisationer och institutioner till personer som har visat en viss nivå av kunskap och expertis inom ett specifikt område av informationsteknologi. Den främsta anledningen till att IT-certifieringar finns är att tillhandahålla ett sätt för arbetsgivare att bedöma potentiella anställdas kompetens och kunskap.",
+        "text-2": "Attilde tog certifiering i AWS Developer Associate 2018 och har certifiering i Kubernetes Administrator (CKA) sedan 2023."
     },
     "contact": {
-        "consult": {
-            "title": "Konsult till ert team",
-            "text": "Vi arbetar med längre uppdrag men även kortare uppdrag. Vi arbetar både on-site och remote och befinner oss främst i centrala delar av Stockholm och Solna."
-        },
-        "collaboration": {
-            "title": "Samarbete med Attilde<",
-            "text": "Vi samarbetar med andra aktörer. Det kan vara andra konsultbolag eller mindre bolag som är i behov av vår kompetens. Ett samarbete med Attilde ska kännas tryggt där vi har en ömsesidig dialog och båda parter ska känna sig nöjda."
+        "title": "Kontakt",
+        "mail": {
+            "title": "Frågor? Ett mail bort.",
+            "text": "Har ni frågor och funderingar kring tjänsterna som erbjuds? Andra frågor som potentiella samarbeten eller dylik? Attilde är ett mail bort. Allt gott!"
         }
-    },
-    "banner": {
-        "text-banner": "Funderingar eller frågor? <a href='mailto:hello@attilde.com'>Maila</a> oss!"
     },
     "footer": {
         "contact": {
-            "mail": {
-                "title": "Kontakt",
-                "mail": "<a href='mailto:hello@attilde.com'>hello@attilde.com</a>"
+            "title": "Kontakt"
             },
-            "address": {
-                "title": "Postadress"
-            }
+        "address": {
+            "title": "Postadress"
         }
     },
-    "container": {
-        "text": "Vi har kakor! För mer info om våra kakor finner du här => <a href='https://attilde.com/cookies.htm'>Use of cookies </a>."
+    "cookies": {
+        "text": "Vi har kakor! För mer info om våra kakor finner du här => <a href='https://attilde.com/cookies.html'>Use of cookies </a>."
     }
 }
