@@ -18,8 +18,8 @@
   font-size: 100%;
 }
 
-/* Cormorant Garamond (SIL Open Font License), hosted with the site: the soft, creative voice.
-   Everything else stays in the steady sans-serif. */
+/* Cormorant Garamond (SIL Open Font License), hosted with the site: the soft, personal voice
+   of the About and Contact headings. Everything else stays in the steady sans-serif. */
 @font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/cormorant-garamond-500.woff2") format("woff2"); }
 @font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/cormorant-garamond-500-italic.woff2") format("woff2"); }
 
@@ -56,7 +56,7 @@ section[id] { scroll-margin-top: 1.2rem; }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .92fr); gap: clamp(2.2rem, 6vw, 6.4rem); align-items: center; padding-block: clamp(3rem, 6vw, 6.4rem); }
 .hero-tilde { margin-bottom: 1.15rem; }
 .hero h1 { font-size: clamp(3rem, 5.5vw, 5.65rem); font-weight: 620; letter-spacing: -.057em; line-height: 1.02; text-wrap: initial; }
-.hero h1 em { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.1em; line-height: .95; letter-spacing: -.01em; color: var(--copper); }
+.hero h1 em { display: block; font-family: Georgia, serif; font-weight: 400; letter-spacing: -.045em; color: var(--copper); }
 .hero-copy > p { margin-top: 1.6rem; max-width: 30rem; color: var(--soft); font-size: clamp(1rem, 1.6vw, 1.18rem); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.9rem; }
 .button { display: inline-flex; justify-content: center; align-items: center; min-height: 3rem; padding: .75rem 1.2rem; border: 1px solid transparent; border-radius: 2rem; font-size: .94rem; font-weight: 650; text-decoration: none; }
@@ -76,11 +76,12 @@ section[id] { scroll-margin-top: 1.2rem; }
 .projects { background: var(--sand); color: var(--ink); }
 .section-intro { display: grid; align-items: end; grid-template-columns: 1.2fr .8fr; gap: 2rem; margin-bottom: clamp(1.9rem, 3.8vw, 3.4rem); }
 .eyebrow { font-size: .875rem; font-weight: 700; color: var(--bronze); letter-spacing: .12em; text-transform: uppercase; margin-bottom: .65rem; }
-h2 { font-family: var(--serif); font-size: clamp(2.6rem, 4.8vw, 4.6rem); font-weight: 500; line-height: 1; letter-spacing: -.015em; }
+h2 { font-size: clamp(2.25rem, 4vw, 4.25rem); font-weight: 620; line-height: 1.04; letter-spacing: -.057em; }
+.about h2, .contact h2 { font-family: var(--serif); font-size: clamp(2.6rem, 4.8vw, 4.6rem); font-weight: 500; line-height: 1; letter-spacing: -.015em; }
 .section-intro > p, .project-intro p, .project-examples p, .about-copy > p:not(.eyebrow), .service-grid p { color: var(--muted); font-size: 1.0625rem; }
 .section-intro > p { max-width: 26rem; justify-self: end; }
 .project-intro p { margin-top: .9rem; max-width: 32rem; }
-.project-illustration { justify-self: end; width: min(100%, 24rem); height: auto; }
+.project-illustration { justify-self: end; width: min(100%, 29rem); height: auto; }
 .project-examples { border-block: 1px solid var(--line); }
 .project-examples article { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(1rem, 3vw, 2.4rem); padding-block: 1.55rem; }
 .project-examples article + article { border-top: 1px solid var(--line); }
@@ -133,7 +134,7 @@ a.project-logo:hover { opacity: .85; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .field { display: grid; gap: .4rem; color: var(--soft); font-size: .85rem; font-weight: 500; }
 .field input, .field select, .field textarea { width: 100%; min-height: 2.9rem; padding: .7rem .85rem; border: 1px solid var(--dark-line); border-radius: .5rem; background: #221f1b; color: var(--cream); font-family: inherit; font-size: 1rem; font-weight: 400; line-height: 1.4; }
-.field select { color-scheme: dark; }
+.field select { appearance: none; padding-right: 2.6rem; background: #221f1b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23e2b282' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right .95rem center / .75rem; color-scheme: dark; cursor: pointer; }
 .field textarea { resize: vertical; min-height: 8rem; }
 .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--copper); outline-offset: 1px; border-color: var(--copper); }
 .contact-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
@@ -146,7 +147,7 @@ a.project-logo:hover { opacity: .85; }
 .form-privacy { color: var(--soft); font-size: .85rem; }
 .about-layout { display: grid; grid-template-columns: .75fr 1fr; gap: clamp(2rem, 7vw, 7rem); align-items: center; }
 .about-portrait { width: 100%; height: auto; aspect-ratio: 1.08; object-fit: cover; object-position: 70% center; border-radius: 2.5rem 1rem 2.5rem 1rem; }
-.about-skyline { margin-top: 1.4rem; width: min(100%, 28rem); height: auto; }
+.about-skyline { margin-top: 1.4rem; width: min(100%, 34rem); height: auto; }
 .about-copy > p:not(.eyebrow) { margin-top: 1rem; max-width: 36rem; }
 .about-copy code { color: var(--bronze); font-weight: 700; font-size: 1.15em; }
 
@@ -176,7 +177,7 @@ a.project-logo:hover { opacity: .85; }
   .hero-photo { min-height: 0; max-height: 29rem; aspect-ratio: 1.65; }
   .section-intro { grid-template-columns: 1fr; gap: 1rem; }
   .section-intro > p { justify-self: start; max-width: 35rem; }
-  .project-illustration { justify-self: start; max-width: 80%; }
+  .project-illustration { justify-self: start; max-width: 92%; }
   .project-examples article { grid-template-columns: 1fr; gap: .55rem; }
   .project-examples article > p { max-width: 36rem; }
   .project-background { grid-template-columns: 1fr; }

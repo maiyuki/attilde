@@ -123,7 +123,7 @@
     "name": "Namn",
     "company": "Företag",
     "email": "E-post",
-    "topic": "Vad gäller det?",
+    "topic": "Ämne",
     "topicPlaceholder": "Välj område",
     "topics": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "message": "Beskriv kort behovet",
-    "send": "Skicka förfrågan",
+    "send": "Skicka",
     "sending": "Skickar…",
     "sent": "Tack! Din förfrågan är skickad.",
     "error": "Det gick inte att skicka. Kontrollera fälten och försök igen.",

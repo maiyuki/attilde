@@ -123,7 +123,7 @@
     "name": "Name",
     "company": "Company",
     "email": "Email",
-    "topic": "What is it about?",
+    "topic": "Topic",
     "topicPlaceholder": "Choose an area",
     "topics": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "message": "Briefly describe what you need",
-    "send": "Send enquiry",
+    "send": "Send",
     "sending": "Sending…",
     "sent": "Thank you! Your enquiry has been sent.",
     "error": "The enquiry could not be sent. Check the fields and try again.",
