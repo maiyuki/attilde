@@ -16,6 +16,7 @@ const OUT = "dist";
 const DEFAULT_LANG = "sv";
 
 const template = readFileSync(join(SRC, "page.html"), "utf8");
+const site = JSON.parse(readFileSync(join(SRC, "site.json"), "utf8")); // settings shared by all languages
 const locales = readdirSync(join(SRC, "locales"))
   .filter((f) => f.endsWith(".json"))
   .map((f) => JSON.parse(readFileSync(join(SRC, "locales", f), "utf8")))
@@ -76,7 +77,7 @@ for (const locale of locales) {
     lang, dir, label, short, flag,
     current: lang === locale.lang ? ' aria-current="page"' : "",
   }));
-  const html = withVersions(render(template, [{ ...locale, root, languages }]));
+  const html = withVersions(render(template, [{ ...locale, root, languages, site }]));
   mkdirSync(join(OUT, locale.dir), { recursive: true });
   writeFileSync(join(OUT, locale.dir, "index.html"), html);
   console.log(`built ${join(OUT, locale.dir, "index.html")}`);

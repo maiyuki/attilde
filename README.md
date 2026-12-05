@@ -20,3 +20,10 @@ en versionsmärkning (`?v=`) så att besökare aldrig får en blandning av gamla
 Bucketen har versionshantering, så äldre filer går att återställa.
 
 Versionen som låg live före den nya sidan (maj 2026) finns i grenen `live-2026-05`.
+
+## Kontaktformulär
+
+Formuläret skickar till en Lambda-funktion som mejlar förfrågan till hello@attilde.com via SES.
+Infrastrukturen ligger i `terraform/contact-form/` (egen state, rör inte S3/CloudFront).
+Formulärets adress står i `website/src/site.json`. Spamskydd: dolt fält, minsta ifyllnadstid,
+bara anrop från attilde.com och stopp för meddelanden med många länkar.

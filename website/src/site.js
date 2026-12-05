@@ -35,5 +35,35 @@ for (const link of document.querySelectorAll('.site-header a[href^="#"]:not([hre
 }
 
 // Keyboard users tabbing into a hidden header should see it.
+// Contact form: sent with fetch; the form stays hidden for browsers without JavaScript.
+const form = document.querySelector(".contact-form");
+if (form) {
+  const status = form.querySelector(".form-status");
+  const button = form.querySelector("button[type=submit]");
+  const show = (text, isError = false) => { status.textContent = text; status.classList.toggle("is-error", isError); };
+  form.hidden = false;
+  form.elements.t.value = Date.now();
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    button.disabled = true;
+    show(form.dataset.sending);
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      if (!response.ok) throw new Error(response.status);
+      form.reset();
+      form.elements.t.value = Date.now();
+      show(form.dataset.sent);
+    } catch {
+      show(form.dataset.error, true);
+    } finally {
+      button.disabled = false;
+    }
+  });
+}
+
 header.addEventListener("focusin", () => header.classList.remove("is-hidden"));
 update();

@@ -20,7 +20,8 @@
     "services": "Tjänster",
     "projects": "Projekt",
     "partners": "Samarbeten",
-    "about": "Om Attilde"
+    "about": "Om Attilde",
+    "contact": "Kontakt"
   },
   "hero": {
     "title": "Plattformar för AI",
@@ -35,28 +36,67 @@
     "title": "Tjänster",
     "intro": "Attilde ger råd, planerar och bygger, från val av teknik till lösning i drift. Bolaget kan hjälpa inför ett beslut, förstärka arbetet i en befintlig miljö eller ta ansvar för en avgränsad leverans.",
     "items": [
-      { "id": "cloud", "title": "Molninfrastruktur", "text": "Molnmiljöer för att utveckla, testa och köra AI och andra digitala tjänster." },
-      { "id": "devops", "title": "DevOps och drift", "text": "Enklare lanseringar och övervakning som hittar fel i tid." },
-      { "id": "automation", "title": "Automation", "text": "Frigöra tid genom att automatisera återkommande moment." }
+      {
+        "id": "cloud",
+        "title": "Molninfrastruktur",
+        "text": "Molnmiljöer för att utveckla, testa och köra AI och andra digitala tjänster."
+      },
+      {
+        "id": "devops",
+        "title": "DevOps och drift",
+        "text": "Enklare lanseringar och övervakning som hittar fel i tid."
+      },
+      {
+        "id": "automation",
+        "title": "Automation",
+        "text": "Frigöra tid genom att automatisera återkommande moment."
+      }
     ]
   },
   "projects": {
     "title": "Projekt",
     "intro": "Ett urval av arbete med tekniska beslut, molninfrastruktur och DevOps.",
     "items": [
-      { "title": "Prioritering av en gemensam plattform", "text": "Samlade behov och krav från flera grupper till en gemensam plan för vad som skulle levereras först." },
-      { "title": "Gemensam grund för molnmiljöer", "text": "En gemensam arkitektur där teamen kan beställa nya miljöer med rätt behörigheter från start." },
-      { "title": "Flytt av en gemensam plattform", "text": "Flytt med övervakning på plats och en plattform som går att underhålla och uppdatera efteråt." },
-      { "title": "Automatiserade flöden för test och lansering", "text": "Återanvändbara steg som gör att ändringar lanseras på samma sätt varje gång, med färre manuella moment." }
+      {
+        "title": "Prioritering av en gemensam plattform",
+        "text": "Samlade behov och krav från flera grupper till en gemensam plan för vad som skulle levereras först."
+      },
+      {
+        "title": "Gemensam grund för molnmiljöer",
+        "text": "En gemensam arkitektur där teamen kan beställa nya miljöer med rätt behörigheter från start."
+      },
+      {
+        "title": "Flytt av en gemensam plattform",
+        "text": "Flytt med övervakning på plats och en plattform som går att underhålla och uppdatera efteråt."
+      },
+      {
+        "title": "Automatiserade flöden för test och lansering",
+        "text": "Återanvändbara steg som gör att ändringar lanseras på samma sätt varje gång, med färre manuella moment."
+      }
     ],
     "industries": {
       "title": "Branscherfarenhet",
       "text": "Attildes kompetens inom molnplattformar, drift och automation kan användas i alla branscher. Exemplen nedan kommer från tidigare uppdrag.",
-      "items": ["Juridisk teknik", "Fordonsindustri", "Detaljhandel", "Digital vård", "Flyg- och rymdteknik", "Yrkesutbildning"]
+      "items": [
+        "Juridisk teknik",
+        "Fordonsindustri",
+        "Detaljhandel",
+        "Digital vård",
+        "Flyg- och rymdteknik",
+        "Yrkesutbildning"
+      ]
     },
     "tech": {
       "title": "Urval av teknikområden",
-      "items": ["Molnarkitektur", "AI-infrastruktur", "AI-agenter", "Containerplattformar", "Infrastruktur som kod", "Automatiserade leveranser (CI/CD)", "Driftövervakning"]
+      "items": [
+        "Molnarkitektur",
+        "AI-infrastruktur",
+        "AI-agenter",
+        "Containerplattformar",
+        "Infrastruktur som kod",
+        "Automatiserade leveranser (CI/CD)",
+        "Driftövervakning"
+      ]
     }
   },
   "partners": {
@@ -76,6 +116,45 @@
     ],
     "portraitAlt": "Porträtt av Mai",
     "skylineAlt": "Illustration av Stockholms stadssiluett"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "intro": "Berätta kort vad ni behöver hjälp med, så återkommer Attilde inom ett par arbetsdagar.",
+    "note": "Formuläret är för förfrågningar om uppdrag. Säljförfrågningar besvaras inte.",
+    "name": "Namn",
+    "company": "Företag",
+    "email": "E-post",
+    "topic": "Vad gäller det?",
+    "topicPlaceholder": "Välj område",
+    "topics": [
+      {
+        "id": "advisory",
+        "label": "Rådgivning och planering"
+      },
+      {
+        "id": "cloud",
+        "label": "Molninfrastruktur"
+      },
+      {
+        "id": "devops",
+        "label": "DevOps och drift"
+      },
+      {
+        "id": "automation",
+        "label": "Automation"
+      },
+      {
+        "id": "other",
+        "label": "Annat uppdrag"
+      }
+    ],
+    "message": "Beskriv kort behovet",
+    "send": "Skicka förfrågan",
+    "sending": "Skickar…",
+    "sent": "Tack! Din förfrågan är skickad.",
+    "error": "Det gick inte att skicka. Kontrollera fälten och försök igen.",
+    "privacy": "Uppgifterna används bara för att svara på din förfrågan.",
+    "honeypot": "Lämna tomt"
   },
   "notFound": {
     "title": "Sidan finns inte",

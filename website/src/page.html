@@ -25,6 +25,7 @@
         <a href="#projekt">{{nav.projects}}</a>
         <a href="#samarbeten">{{nav.partners}}</a>
         <a href="#om">{{nav.about}}</a>
+        <a href="#kontakt">{{nav.contact}}</a>
       </nav>
       <nav class="language-switch" aria-label="{{a11y.languageNav}}">
 {{#each languages}}
@@ -144,6 +145,44 @@
 {{/each}}
             <img class="about-skyline" src="{{root}}images/stockholm.svg" width="674" height="203" alt="{{about.skylineAlt}}" loading="lazy">
           </div>
+        </div>
+      </section>
+
+      <section class="contact" id="kontakt" aria-labelledby="kontakt-rubrik">
+        <div class="frame section-space contact-layout">
+          <div class="contact-intro">
+            <h2 id="kontakt-rubrik">{{contact.title}}</h2>
+            <p>{{contact.intro}}</p>
+            <p class="contact-note">{{contact.note}}</p>
+          </div>
+          <form class="contact-form" action="{{site.formEndpoint}}" method="post" hidden data-sending="{{contact.sending}}" data-sent="{{contact.sent}}" data-error="{{contact.error}}">
+            <input type="hidden" name="t" value="">
+            <input type="hidden" name="lang" value="{{lang}}">
+            <div class="contact-trap" aria-hidden="true">
+              <label>{{contact.honeypot}} <input name="website" tabindex="-1" autocomplete="off"></label>
+            </div>
+            <div class="field-row">
+              <label class="field"><span>{{contact.name}}</span><input name="name" autocomplete="name" maxlength="100" required></label>
+              <label class="field"><span>{{contact.company}}</span><input name="company" autocomplete="organization" maxlength="150" required></label>
+            </div>
+            <div class="field-row">
+              <label class="field"><span>{{contact.email}}</span><input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+              <label class="field"><span>{{contact.topic}}</span>
+                <select name="topic" required>
+                  <option value="" disabled selected>{{contact.topicPlaceholder}}</option>
+{{#each contact.topics}}
+                  <option value="{{id}}">{{label}}</option>
+{{/each}}
+                </select>
+              </label>
+            </div>
+            <label class="field"><span>{{contact.message}}</span><textarea name="message" rows="5" minlength="10" maxlength="4000" required></textarea></label>
+            <div class="form-actions">
+              <button class="button button-main" type="submit">{{contact.send}}</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </div>
+            <p class="form-privacy">{{contact.privacy}}</p>
+          </form>
         </div>
       </section>
     </main>
