@@ -77,25 +77,25 @@
     "industries": {
       "title": "Urval av branscherfarenheter",
       "items": [
-        "Juridisk teknik",
-        "Fordonsindustri",
         "Detaljhandel",
         "Digital vård",
         "Flyg- och rymdteknik",
-        "Yrkesutbildning",
-        "Militär"
+        "Fordonsindustri",
+        "Juridisk teknik",
+        "Militär",
+        "Yrkesutbildning"
       ]
     },
     "tech": {
       "title": "Urval av teknikområden",
       "items": [
-        "Molnarkitektur",
-        "AI-infrastruktur",
         "AI-agenter",
-        "Containerplattformar",
-        "Infrastruktur som kod",
+        "AI-infrastruktur",
         "Automatiserade leveranser (CI/CD)",
-        "Driftövervakning"
+        "Containerplattformar",
+        "Driftövervakning",
+        "Infrastruktur som kod",
+        "Molnarkitektur"
       ]
     }
   },

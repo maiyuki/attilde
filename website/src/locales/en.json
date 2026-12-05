@@ -77,24 +77,24 @@
     "industries": {
       "title": "Selected industry experience",
       "items": [
-        "Legal tech",
-        "Automotive",
-        "Retail",
-        "Digital healthcare",
         "Aerospace",
-        "Vocational education",
-        "Military"
+        "Automotive",
+        "Digital healthcare",
+        "Legal tech",
+        "Military",
+        "Retail",
+        "Vocational education"
       ]
     },
     "tech": {
       "title": "Selected technical areas",
       "items": [
-        "Cloud architecture",
-        "AI infrastructure",
         "AI agents",
+        "AI infrastructure",
+        "Automated delivery (CI/CD)",
+        "Cloud architecture",
         "Container platforms",
         "Infrastructure as code",
-        "Automated delivery (CI/CD)",
         "Operational monitoring"
       ]
     }
