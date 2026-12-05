@@ -124,8 +124,9 @@ a.project-logo:hover { opacity: .85; }
 .about-copy > p:not(.eyebrow) { margin-top: 1rem; max-width: 36rem; }
 .about-copy code { color: var(--bronze); font-weight: 700; font-size: 1.15em; }
 
-.footer-layout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 1rem; min-height: 5.6rem; padding-block: 1rem; color: var(--soft); font-size: .875rem; }
-.footer-layout p span { padding-inline: .2rem; }
+.footer-layout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 2rem; padding-block: clamp(2.5rem, 5vw, 3.5rem); color: var(--soft); font-size: .875rem; }
+.footer-info { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; margin: 0; padding: 0; list-style: none; line-height: 1.6; }
+.footer-info li + li::before { content: "·"; margin-right: 1.1rem; color: var(--warm-line); }
 .to-top { position: fixed; z-index: 20; right: 1.25rem; bottom: 1.25rem; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; color: #241a13; background: var(--copper); box-shadow: 0 .4rem 1.2rem #0000003d; opacity: 0; visibility: hidden; transform: translateY(.75rem); transition: opacity .25s ease, transform .25s ease, visibility .25s; }
 .to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
 .to-top:hover { background: var(--copper-light); }
@@ -171,5 +172,7 @@ a.project-logo:hover { opacity: .85; }
   :root { --frame: calc(100% - 2.5rem); }
   .hero h1 { font-size: clamp(2.55rem, 9.2vw, 3.6rem); }
   .hero-photo { aspect-ratio: 1.35; }
-  .footer-layout p { width: 100%; order: 1; }
+  .footer-layout { flex-direction: column; align-items: flex-start; padding-block: 2.75rem 5.5rem; }
+  .footer-info { flex-direction: column; gap: .15rem; }
+  .footer-info li + li::before { content: none; }
 }
