@@ -43,28 +43,11 @@
   "projects": {
     "title": "Projects",
     "intro": "Selected work in technical decision-making, cloud infrastructure and DevOps.",
-    "valueLabel": "Business value",
     "items": [
-      {
-        "title": "Setting priorities for a shared platform",
-        "text": "The work brought together the needs of different groups and balanced security, data and delivery requirements when deciding what to do next.",
-        "value": "A shared plan for what to deliver first and which requirements it needed to meet."
-      },
-      {
-        "title": "A shared foundation for cloud environments",
-        "text": "The project established a common architecture for development and production environments, defined permissions and gave teams a way to request new environments.",
-        "value": "Teams can request new environments in a consistent way, with the right permissions from the start."
-      },
-      {
-        "title": "Migrating a shared platform",
-        "text": "The migration included setting up monitoring and preparing the platform for future updates.",
-        "value": "Teams can keep working on a shared platform that can be maintained after the move."
-      },
-      {
-        "title": "Automated testing and release workflows",
-        "text": "The work automated steps that teams could reuse in test and production environments.",
-        "value": "Changes can be released consistently, with less manual preparation."
-      }
+      { "title": "Setting priorities for a shared platform", "text": "Brought the needs and requirements of several groups together into a shared plan for what to deliver first." },
+      { "title": "A shared foundation for cloud environments", "text": "A common architecture where teams can request new environments with the right permissions from the start." },
+      { "title": "Migrating a shared platform", "text": "A migration with monitoring in place and a platform that can be maintained and updated afterwards." },
+      { "title": "Automated testing and release workflows", "text": "Reusable steps so changes are released the same way every time, with fewer manual tasks." }
     ],
     "industries": {
       "title": "Industry experience",

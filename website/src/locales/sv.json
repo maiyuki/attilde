@@ -43,28 +43,11 @@
   "projects": {
     "title": "Projekt",
     "intro": "Ett urval av arbete med tekniska beslut, molninfrastruktur och DevOps.",
-    "valueLabel": "Värde för verksamheten",
     "items": [
-      {
-        "title": "Prioritering av en gemensam plattform",
-        "text": "Arbetet omfattade att samla behov från olika grupper och väga samman krav på säkerhet, data och leveranser när nästa steg skulle beslutas.",
-        "value": "En gemensam plan för vad som skulle levereras först och vilka krav leveransen behövde möta."
-      },
-      {
-        "title": "Gemensam grund för molnmiljöer",
-        "text": "Projektet omfattade en gemensam arkitektur för utvecklings- och driftmiljöer, behörigheter och ett sätt för teamen att beställa nya miljöer.",
-        "value": "Nya miljöer kan beställas på samma sätt, med rätt behörigheter från start."
-      },
-      {
-        "title": "Flytt av en gemensam plattform",
-        "text": "I flytten ingick att sätta upp övervakning och förbereda plattformen för kommande uppdateringar.",
-        "value": "Arbetet kan fortsätta på en gemensam plattform som går att underhålla efter flytten."
-      },
-      {
-        "title": "Automatiserade flöden för test och lansering",
-        "text": "Arbetet omfattade automatiserade steg som teamen kunde återanvända i test- och driftmiljöer.",
-        "value": "Ändringar kan lanseras på samma sätt varje gång, med färre manuella förberedelser."
-      }
+      { "title": "Prioritering av en gemensam plattform", "text": "Samlade behov och krav från flera grupper till en gemensam plan för vad som skulle levereras först." },
+      { "title": "Gemensam grund för molnmiljöer", "text": "En gemensam arkitektur där teamen kan beställa nya miljöer med rätt behörigheter från start." },
+      { "title": "Flytt av en gemensam plattform", "text": "Flytt med övervakning på plats och en plattform som går att underhålla och uppdatera efteråt." },
+      { "title": "Automatiserade flöden för test och lansering", "text": "Återanvändbara steg som gör att ändringar lanseras på samma sätt varje gång, med färre manuella moment." }
     ],
     "industries": {
       "title": "Branscherfarenhet",
