@@ -19,6 +19,10 @@ och tömmer CloudFront-cachen. Sidor kontrolleras alltid på nytt av webbläsare
 en versionsmärkning (`?v=`) så att besökare aldrig får en blandning av gamla och nya filer.
 Bucketen har versionshantering, så äldre filer går att återställa.
 
+CloudFront komprimerar textfiler (HTML, CSS, JS, SVG). Det är påslaget med AWS CLI eftersom
+modulen `s3-static-website` saknar `compress = true` i `default_cache_behavior`. Lägg till det i
+modulen innan nästa `terraform apply` i `terraform/`, annars stängs komprimeringen av igen.
+
 Versionen som låg live före den nya sidan (maj 2026) finns i grenen `live-2026-05`.
 
 ## Kontaktformulär

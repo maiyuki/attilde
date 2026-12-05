@@ -17,6 +17,7 @@ const DEFAULT_LANG = "sv";
 
 const template = readFileSync(join(SRC, "page.html"), "utf8");
 const site = JSON.parse(readFileSync(join(SRC, "site.json"), "utf8")); // settings shared by all languages
+site.year = Math.max(new Date().getFullYear(), site.copyrightMinYear); // © year in the footer
 const locales = readdirSync(join(SRC, "locales"))
   .filter((f) => f.endsWith(".json"))
   .map((f) => JSON.parse(readFileSync(join(SRC, "locales", f), "utf8")))
