@@ -75,15 +75,15 @@
       }
     ],
     "industries": {
-      "title": "Branscherfarenhet",
-      "text": "Exempel på branscher från tidigare uppdrag.",
+      "title": "Urval av branscherfarenheter",
       "items": [
         "Juridisk teknik",
         "Fordonsindustri",
         "Detaljhandel",
         "Digital vård",
         "Flyg- och rymdteknik",
-        "Yrkesutbildning"
+        "Yrkesutbildning",
+        "Militär"
       ]
     },
     "tech": {
@@ -110,9 +110,9 @@
     "title": "Mai driver Attilde",
     "paragraphs": [
       "Mai är senior IT-konsult och kombinerar rådgivning med eget tekniskt arbete, från arkitektur och planering till att bygga och driftsätta lösningar.",
-      "Hon har arbetat med IT sedan 2017 och driver Attilde sedan 2022. Innan dess arbetade hon i många olika branscher och yrken, bland annat med produktionsledning och design. Det ger henne en bred förståelse för hur olika verksamheter fungerar, och kunderna får mer än en typisk IT-konsult.",
+      "Hon är en rutinerad konsult som har arbetat med IT sedan 2017 och drivit Attilde sedan 2022. Större delen av yrkeslivet har handlat om projekt och leveranser, i många olika roller och branscher. Det ger förståelse för helheten och ödmjukhet inför uppgiften, och kunderna får mer än en typisk IT-konsult.",
       "Hon har också erfarenhet av att undervisa och ta fram praktiska övningar.",
-      "Namnet Attilde kommer från tecknet <code>~</code>, som i många datorsystem står för användarens hemmapp."
+      "Namnet Attilde kommer från tecknet <code>~</code>, som i Linux-terminalen och andra Unix-system står för användarens hemmapp."
     ],
     "portraitAlt": "Porträtt av Mai",
     "skylineAlt": "Illustration av Stockholms stadssiluett"
@@ -147,7 +147,7 @@
         "label": "Annat"
       }
     ],
-    "message": "Beskriv kort behovet",
+    "message": "Dina funderingar och frågor",
     "send": "Skicka",
     "sending": "Skickar…",
     "sent": "Tack! Din förfrågan är skickad.",

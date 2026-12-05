@@ -68,8 +68,8 @@ section[id] { scroll-margin-top: 1.2rem; }
 .hero-photo { position: relative; width: 100%; aspect-ratio: 1.15; align-self: stretch; min-height: 25rem; isolation: isolate; overflow: hidden; background: #40352c; border: 1px solid #66584b; border-radius: 3.25rem 1rem 3.25rem 1rem; }
 .hero-photo::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, #130d09db 0%, transparent 36%), linear-gradient(120deg, #77533836, transparent 80%); }
 .hero-photo img { position: absolute; height: 100%; width: 100%; object-fit: cover; object-position: 46% 52%; filter: sepia(.28) brightness(1.05); }
-.hero-photo figcaption { display: inline-flex; align-items: center; gap: .5rem; position: absolute; left: 1.25rem; bottom: 1.15rem; z-index: 1; color: white; font-size: .875rem; font-weight: 500; }
-.location-dot { width: .44rem; height: .44rem; border-radius: 50%; background: var(--copper); }
+.hero-photo figcaption { display: inline-flex; align-items: center; gap: .5rem; position: absolute; left: 1.25rem; bottom: 1.15rem; z-index: 1; color: white; font-size: .78rem; font-weight: 500; letter-spacing: .01em; }
+.location-dot { width: .38rem; height: .38rem; border-radius: 50%; background: var(--copper); }
 
 .section-space { padding-block: clamp(3.4rem, 7vw, 6.3rem); }
 .services, .about { background: var(--cream); color: var(--ink); }

@@ -75,15 +75,15 @@
       }
     ],
     "industries": {
-      "title": "Industry experience",
-      "text": "Attilde’s expertise in cloud platforms, operations and automation applies across industries. These examples come from previous engagements.",
+      "title": "Selected industry experience",
       "items": [
         "Legal tech",
         "Automotive",
         "Retail",
         "Digital healthcare",
         "Aerospace",
-        "Vocational education"
+        "Vocational education",
+        "Military"
       ]
     },
     "tech": {
@@ -110,9 +110,9 @@
     "title": "Mai runs Attilde",
     "paragraphs": [
       "Mai is a senior IT consultant who combines advisory work with hands-on engineering, from architecture and planning to building and deploying solutions.",
-      "She has worked in IT since 2017 and has run Attilde since 2022. Before that, she worked across many industries and roles, including production management and design. That gives her a broad understanding of how different organisations work, so clients get more than a typical IT consultant.",
+      "She is an experienced consultant who has worked in IT since 2017 and has run Attilde since 2022. Most of her career has been about projects and delivery, in many different roles and industries. That brings an understanding of the bigger picture and humility towards the task, so clients get more than a typical IT consultant.",
       "She also has experience teaching and developing hands-on exercises.",
-      "The name Attilde comes from the symbol <code>~</code>, which stands for the user’s home directory on many systems."
+      "The name Attilde comes from the symbol <code>~</code>, which stands for the user’s home directory in the Linux terminal and other Unix systems."
     ],
     "portraitAlt": "Portrait of Mai",
     "skylineAlt": "Illustration of the Stockholm skyline"
@@ -147,7 +147,7 @@
         "label": "Other engagement"
       }
     ],
-    "message": "Briefly describe what you need",
+    "message": "Your thoughts and questions",
     "send": "Send",
     "sending": "Sending…",
     "sent": "Thank you! Your enquiry has been sent.",

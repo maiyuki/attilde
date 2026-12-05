@@ -90,7 +90,6 @@
           <div class="project-background">
             <div>
               <h3>{{projects.industries.title}}</h3>
-              <p>{{projects.industries.text}}</p>
               <ul>
 {{#each projects.industries.items}}
                 <li>{{.}}</li>
@@ -192,7 +191,7 @@
         <a class="brand" href="#start" aria-label="{{a11y.backToTop}}"><img src="{{root}}images/logo.svg" width="128" height="29" alt="Attilde"></a>
         <ul class="footer-info">
           <li>© {{site.year}} Attilde AB</li>
-          <li>Stockholm</li>
+          <li>{{hero.location}}</li>
           <li>{{footer.orgNr}} 559382-8964</li>
         </ul>
       </div>
