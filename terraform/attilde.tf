@@ -38,9 +38,3 @@ resource "aws_s3_bucket_lifecycle_configuration" "logs" {
     }
   }
 }
-
-# The rule was first created with the AWS CLI; this brings it under Terraform on the next apply.
-import {
-  to = aws_s3_bucket_lifecycle_configuration.logs
-  id = "logs.attilde.com"
-}
