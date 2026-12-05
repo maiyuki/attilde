@@ -8,3 +8,33 @@ module "attilde_static_website" {
       Description = "Managed by terraform"
   }
 }
+
+# GDPR: access logs contain IP addresses, so they are kept for 90 days only.
+# The bucket is versioned, so old versions and delete markers are cleaned up too.
+resource "aws_s3_bucket_lifecycle_configuration" "logs" {
+  bucket = "logs.attilde.com"
+
+  rule {
+    id     = "delete-logs-after-90-days"
+    status = "Enabled"
+    filter {}
+    expiration {
+      days = 90
+    }
+    noncurrent_version_expiration {
+      noncurrent_days = 1
+    }
+    abort_incomplete_multipart_upload {
+      days_after_initiation = 1
+    }
+  }
+
+  rule {
+    id     = "remove-expired-delete-markers"
+    status = "Enabled"
+    filter {}
+    expiration {
+      expired_object_delete_marker = true
+    }
+  }
+}
