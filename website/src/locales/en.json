@@ -58,10 +58,6 @@
     "intro": "Selected work in technical decision-making, cloud infrastructure and DevOps.",
     "items": [
       {
-        "title": "Setting priorities for a shared platform",
-        "text": "Brought the needs and requirements of several groups together into a shared plan for what to deliver first."
-      },
-      {
         "title": "A shared foundation for cloud environments",
         "text": "A common architecture where teams can request new environments with the right permissions from the start."
       },

@@ -58,10 +58,6 @@
     "intro": "Ett urval av arbete med tekniska beslut, molninfrastruktur och DevOps.",
     "items": [
       {
-        "title": "Prioritering av en gemensam plattform",
-        "text": "Samlade behov och krav från flera grupper till en gemensam plan för vad som skulle levereras först."
-      },
-      {
         "title": "Gemensam grund för molnmiljöer",
         "text": "En gemensam arkitektur där teamen kan beställa nya miljöer med rätt behörigheter från start."
       },
