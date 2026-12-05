@@ -5,7 +5,7 @@
   "short": "EN",
   "flag": "flag-gb.svg",
   "meta": {
-    "title": "Attilde | AI platforms from idea to production",
+    "title": "Attilde | Cloud and AI platforms from idea to production",
     "description": "Attilde is based in Stockholm and works worldwide, providing technology advice, planning and hands-on implementation for AI and cloud."
   },
   "a11y": {
@@ -24,7 +24,7 @@
     "contact": "Contact"
   },
   "hero": {
-    "title": "AI platforms",
+    "title": "Cloud and AI platforms",
     "titleAccent": "from idea to production.",
     "text": "Attilde is an independent specialist consultancy in AI and cloud, based in Stockholm and working worldwide. It helps organisations all the way, from choosing technology and planning the work to building, testing and deploying solutions.",
     "ctaServices": "View services",

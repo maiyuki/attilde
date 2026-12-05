@@ -5,7 +5,7 @@
   "short": "SV",
   "flag": "flag-se.svg",
   "meta": {
-    "title": "Attilde | Plattformar för AI, från idé till drift",
+    "title": "Attilde | Plattformar för moln och AI, från idé till drift",
     "description": "Attilde arbetar globalt med rådgivning, planering och praktiskt genomförande inom AI och moln, med bas i Stockholm."
   },
   "a11y": {
@@ -24,7 +24,7 @@
     "contact": "Kontakt"
   },
   "hero": {
-    "title": "Plattformar för AI",
+    "title": "Plattformar för moln och AI",
     "titleAccent": "från idé till drift.",
     "text": "Attilde är ett självständigt specialistbolag inom AI och moln, med bas i Stockholm och uppdrag globalt. Bolaget hjälper organisationer hela vägen, från teknikval och planering till att bygga, testa och driftsätta lösningar.",
     "ctaServices": "Se tjänster",
