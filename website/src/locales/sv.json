@@ -119,8 +119,7 @@
   },
   "contact": {
     "title": "Kontakt",
-    "intro": "Berätta kort vad ni behöver hjälp med, så återkommer Attilde inom ett par arbetsdagar.",
-    "note": "Formuläret är för förfrågningar om uppdrag. Säljförfrågningar besvaras inte.",
+    "note": "Formuläret är för förfrågningar om rådgivning. Säljförfrågningar besvaras inte.",
     "name": "Namn",
     "company": "Företag",
     "email": "E-post",
