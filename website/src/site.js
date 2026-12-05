@@ -1,3 +1,10 @@
+// Keep old bookmarks working while showing the directory URL in the address bar.
+const pageUrl = new URL(location.href);
+if (pageUrl.pathname.endsWith("/index.html")) {
+  pageUrl.pathname = pageUrl.pathname.slice(0, -"index.html".length);
+  history.replaceState(history.state, "", pageUrl);
+}
+
 // Header: hides while scrolling down, comes back when scrolling up.
 // "Back to top" button: same rhythm, and only once the visitor is past the first screen.
 const header = document.querySelector(".header-bar");
