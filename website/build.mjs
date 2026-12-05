@@ -69,7 +69,7 @@ const withVersions = (html) =>
     (_, attr, prefix, file) => `${attr}="${prefix}${file}?v=${version(file)}"`);
 
 rmSync(OUT, { recursive: true, force: true });
-cpSync(join(SRC, "images"), join(OUT, "images"), { recursive: true, filter: (p) => !p.endsWith(".DS_Store") });
+for (const dir of ["images", "fonts"]) cpSync(join(SRC, dir), join(OUT, dir), { recursive: true, filter: (p) => !p.endsWith(".DS_Store") });
 for (const file of ["style.css", "site.js"]) cpSync(join(SRC, file), join(OUT, file));
 
 for (const locale of locales) {
