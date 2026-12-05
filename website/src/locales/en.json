@@ -55,7 +55,7 @@
   },
   "projects": {
     "title": "Projects",
-    "intro": "Selected work in technical decision-making, cloud infrastructure and DevOps.",
+    "intro": "Selected work in cloud infrastructure, DevOps and automation.",
     "items": [
       {
         "title": "A shared foundation for cloud environments",

@@ -55,7 +55,7 @@
   },
   "projects": {
     "title": "Projekt",
-    "intro": "Ett urval av arbete med tekniska beslut, molninfrastruktur och DevOps.",
+    "intro": "Ett urval av arbete med molninfrastruktur, DevOps och automation.",
     "items": [
       {
         "title": "Gemensam grund för molnmiljöer",
