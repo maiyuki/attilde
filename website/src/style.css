@@ -147,6 +147,7 @@ a.project-logo:hover { opacity: .85; }
 .form-privacy { color: var(--soft); font-size: .85rem; }
 .about-layout { display: grid; grid-template-columns: .75fr 1fr; gap: clamp(2rem, 7vw, 7rem); align-items: center; }
 .about-portrait { width: 100%; height: auto; aspect-ratio: 1.08; object-fit: cover; object-position: 70% center; border-radius: 2.5rem 1rem 2.5rem 1rem; }
+.about-signature { display: block; margin-top: 1.1rem; width: 7.5rem; height: auto; }
 .about-skyline { margin-top: 1.4rem; width: min(100%, 34rem); height: auto; }
 .about-copy > p:not(.eyebrow) { margin-top: 1rem; max-width: 36rem; }
 .about-copy code { color: var(--bronze); font-weight: 700; font-size: 1.15em; }
