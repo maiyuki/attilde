@@ -19,8 +19,8 @@
   "nav": {
     "services": "Services",
     "projects": "Projects",
-    "partners": "Partnerships",
-    "about": "About Attilde",
+    "partners": "Partners",
+    "about": "About",
     "contact": "Contact"
   },
   "hero": {
@@ -34,22 +34,22 @@
   },
   "services": {
     "title": "Services",
-    "intro": "Attilde advises, plans and builds, from choosing technology to a solution in production. It can help you make a technical decision, support an existing platform or take responsibility for a defined piece of work.",
+    "intro": "Attilde advises, plans and builds, from choosing technology to a solution in production. It can help you make a technical decision, support an existing platform or take responsibility for a defined piece of work. While something is being built, Attilde also runs it.",
     "items": [
       {
         "id": "cloud",
         "title": "Cloud infrastructure",
-        "text": "Cloud environments for developing, testing and running AI and other digital services."
+        "text": "Environments on AWS and OpenStack, built as code, for developing, testing and running AI and other digital services."
       },
       {
         "id": "devops",
-        "title": "DevOps and operations",
-        "text": "Simpler releases and monitoring that catches problems early."
+        "title": "DevOps and automation",
+        "text": "Automated testing and release workflows, and monitoring that catches problems early."
       },
       {
-        "id": "automation",
-        "title": "Automation",
-        "text": "Free up time by automating recurring tasks."
+        "id": "ai",
+        "title": "AI in production",
+        "text": "Platforms where AI models and agents run securely, and AI tools that development teams can rely on."
       }
     ]
   },
@@ -58,16 +58,19 @@
     "intro": "Selected work in cloud infrastructure, DevOps and automation.",
     "items": [
       {
-        "title": "A shared foundation for cloud environments",
-        "text": "A common architecture where teams can request new environments with the right permissions from the start."
+        "sector": "Automotive",
+        "title": "A shared code platform for an entire group",
+        "text": "The team took over responsibility for the platform where the group’s development teams build and ship code. Upgrades, monitoring and security are managed as code, and new AI tools for developers were introduced step by step."
       },
       {
-        "title": "Migrating a shared platform",
-        "text": "A migration with monitoring in place and a platform that can be maintained and updated afterwards."
+        "sector": "Digital healthcare",
+        "title": "A platform for a fast-growing company",
+        "text": "A small platform team supporting around 200 developers. By the end of the engagement every deployment was automated, with monitoring, on-call and incident routines in place."
       },
       {
-        "title": "Automated testing and release workflows",
-        "text": "Reusable steps so changes are released the same way every time, with fewer manual tasks."
+        "sector": "Retail",
+        "title": "A new delivery toolchain where operations cannot stop",
+        "text": "Introducing a new platform for code and delivery in a hybrid on-premises and cloud environment, where availability matters around the clock."
       }
     ],
     "industries": {
@@ -132,11 +135,11 @@
       },
       {
         "id": "devops",
-        "label": "DevOps and operations"
+        "label": "DevOps and automation"
       },
       {
-        "id": "automation",
-        "label": "Automation"
+        "id": "ai",
+        "label": "AI in production"
       },
       {
         "id": "other",

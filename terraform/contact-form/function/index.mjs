@@ -5,10 +5,10 @@ import { SESv2Client, SendEmailCommand } from "@aws-sdk/client-sesv2";
 const ses = new SESv2Client({});
 const { RECIPIENT, SENDER, ALLOWED_ORIGINS } = process.env;
 const origins = ALLOWED_ORIGINS.split(",");
-const TOPICS = ["advisory", "cloud", "devops", "automation", "other"];
+const TOPICS = ["advisory", "cloud", "devops", "ai", "other"];
 const TOPIC_NAMES = {
-  advisory: "Rådgivning och planering", cloud: "Molninfrastruktur", devops: "DevOps och drift",
-  automation: "Automation", other: "Annat uppdrag",
+  advisory: "Rådgivning och planering", cloud: "Molninfrastruktur", devops: "DevOps och automation",
+  ai: "AI i drift", other: "Annat uppdrag",
 };
 const MIN_SECONDS = 4; // nobody fills in the form faster than this
 const MAX_LINKS = 2; // sales spam is usually full of links

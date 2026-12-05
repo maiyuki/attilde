@@ -34,22 +34,22 @@
   },
   "services": {
     "title": "Tjänster",
-    "intro": "Attilde ger råd, planerar och bygger, från val av teknik till lösning i drift. Bolaget kan hjälpa inför ett beslut, förstärka arbetet i en befintlig miljö eller ta ansvar för en avgränsad leverans.",
+    "intro": "Attilde ger råd, planerar och bygger, från val av teknik till lösning i drift. Bolaget kan hjälpa inför ett beslut, förstärka arbetet i en befintlig miljö eller ta ansvar för en avgränsad leverans. Medan något byggs sköter Attilde även driften.",
     "items": [
       {
         "id": "cloud",
         "title": "Molninfrastruktur",
-        "text": "Molnmiljöer för att utveckla, testa och köra AI och andra digitala tjänster."
+        "text": "Miljöer på AWS och OpenStack, byggda som kod, för att utveckla, testa och köra AI och andra digitala tjänster."
       },
       {
         "id": "devops",
-        "title": "DevOps och drift",
-        "text": "Enklare lanseringar och övervakning som hittar fel i tid."
+        "title": "DevOps och automation",
+        "text": "Automatiserade flöden för test och lansering, och övervakning som hittar fel i tid."
       },
       {
-        "id": "automation",
-        "title": "Automation",
-        "text": "Frigöra tid genom att automatisera återkommande moment."
+        "id": "ai",
+        "title": "AI i drift",
+        "text": "Plattformar där AI-modeller och agenter körs säkert, och AI-verktyg som utvecklingsteamen kan lita på."
       }
     ]
   },
@@ -58,16 +58,19 @@
     "intro": "Ett urval av arbete med molninfrastruktur, DevOps och automation.",
     "items": [
       {
-        "title": "Gemensam grund för molnmiljöer",
-        "text": "En gemensam arkitektur där teamen kan beställa nya miljöer med rätt behörigheter från start."
+        "sector": "Fordonsindustri",
+        "title": "Gemensam kodplattform för en hel koncern",
+        "text": "Teamet tog över ansvaret för plattformen där koncernens utvecklingsteam bygger och levererar kod. Uppgraderingar, övervakning och säkerhet sköts som kod, och nya AI-verktyg för utvecklarna infördes steg för steg."
       },
       {
-        "title": "Flytt av en gemensam plattform",
-        "text": "Flytt med övervakning på plats och en plattform som går att underhålla och uppdatera efteråt."
+        "sector": "Digital vård",
+        "title": "Plattform för ett bolag i snabb tillväxt",
+        "text": "Ett litet plattformsteam som stöttade omkring 200 utvecklare. Vid uppdragets slut var alla driftsättningar automatiserade, och övervakning, jour och rutiner för incidenter var på plats."
       },
       {
-        "title": "Automatiserade flöden för test och lansering",
-        "text": "Återanvändbara steg som gör att ändringar lanseras på samma sätt varje gång, med färre manuella moment."
+        "sector": "Detaljhandel",
+        "title": "Ny leveranskedja där driften inte får stanna",
+        "text": "Införande av en ny plattform för kod och leveranser i en blandad miljö med egen drift och moln, där tillgängligheten är avgörande dygnet runt."
       }
     ],
     "industries": {
@@ -132,11 +135,11 @@
       },
       {
         "id": "devops",
-        "label": "DevOps och drift"
+        "label": "DevOps och automation"
       },
       {
-        "id": "automation",
-        "label": "Automation"
+        "id": "ai",
+        "label": "AI i drift"
       },
       {
         "id": "other",
