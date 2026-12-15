@@ -19,7 +19,7 @@
   "nav": {
     "services": "Services",
     "projects": "Projects",
-    "tools": "In-house",
+    "tools": "Labs",
     "partners": "Partners",
     "about": "About",
     "contact": "Contact"
@@ -56,7 +56,7 @@
   },
   "projects": {
     "title": "Projects",
-    "intro": "Selected work in cloud infrastructure, DevOps and automation.",
+    "intro": "Selected client work in cloud infrastructure, DevOps and automation.",
     "items": [
       {
         "sector": "Automotive",
@@ -100,7 +100,7 @@
     }
   },
   "tools": {
-    "title": "In-house projects",
+    "title": "Attilde Labs",
     "intro": "Alongside advisory and technical work for clients, Attilde identifies areas that may need a solution built on technology, and runs its own projects around them.",
     "steps": [
       {
@@ -162,7 +162,7 @@
       "paragraphs": [
         "Mai has worked in many industries since her teens. That has given her a broad understanding of the challenges different organisations face.",
         "It is also where her interest in building stable foundations comes from, so that others can keep doing what they are good at. It is something that brings her joy, and it led to cloud infrastructure, CI/CD, DevOps and technical advice.",
-        "The knowledge can be applied in many different industries, and curiosity is what drives her."
+        "The knowledge can be applied in many different industries, and what drives her is curiosity and the ability to think one step further."
       ],
       "educationTitle": "Education and certifications",
       "education": [
@@ -206,7 +206,7 @@
   },
   "contact": {
     "title": "Contact",
-    "note": "This form is for enquiries about engagements and feedback on Attilde’s in-house projects. Sales enquiries will not be answered.",
+    "note": "This form is for enquiries about engagements and feedback on the projects in Attilde Labs. Sales enquiries will not be answered.",
     "name": "Name",
     "company": "Company",
     "email": "Email",

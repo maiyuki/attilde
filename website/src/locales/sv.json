@@ -19,7 +19,7 @@
   "nav": {
     "services": "Tjänster",
     "projects": "Projekt",
-    "tools": "Egna projekt",
+    "tools": "Labs",
     "partners": "Samarbeten",
     "about": "Om Attilde",
     "contact": "Kontakt"
@@ -56,7 +56,7 @@
   },
   "projects": {
     "title": "Projekt",
-    "intro": "Ett urval av arbete med molninfrastruktur, DevOps och automation.",
+    "intro": "Ett urval av arbete för kund inom molninfrastruktur, DevOps och automation.",
     "items": [
       {
         "sector": "Fordonsindustri",
@@ -100,7 +100,7 @@
     }
   },
   "tools": {
-    "title": "Egna projekt",
+    "title": "Attilde Labs",
     "intro": "Utöver rådgivning och tekniskt arbete hos kund identifierar Attilde områden som kan behöva en lösning med hjälp av teknik, och driver egna projekt kring dem.",
     "steps": [
       {
@@ -162,7 +162,7 @@
       "paragraphs": [
         "Mai har arbetat i många branscher sedan tonåren. Det har gett en bred förståelse för de utmaningar som olika verksamheter möter.",
         "Därifrån kommer intresset för att bygga stabila grunder att stå på, så att andra kan fortsätta göra det de är bra på. Det är något som ger henne glädje, och det ledde vidare till molninfrastruktur, CI/CD, DevOps och teknisk rådgivning.",
-        "Kunskaperna går att använda i många olika branscher, och det är nyfikenheten som driver henne."
+        "Kunskaperna går att använda i många olika branscher, och det är nyfikenheten och förmågan att tänka ett steg längre som driver henne."
       ],
       "educationTitle": "Utbildningar och certifieringar",
       "education": [
@@ -206,7 +206,7 @@
   },
   "contact": {
     "title": "Kontakt",
-    "note": "Formuläret är för förfrågningar om uppdrag och feedback på Attildes egna projekt. Säljförfrågningar besvaras inte.",
+    "note": "Formuläret är för förfrågningar om uppdrag och feedback på projekten i Attilde Labs. Säljförfrågningar besvaras inte.",
     "name": "Namn",
     "company": "Företag",
     "email": "E-post",
