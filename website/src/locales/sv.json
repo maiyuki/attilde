@@ -208,7 +208,7 @@
     "title": "Kontakt",
     "note": "Formuläret är för förfrågningar om uppdrag och feedback på projekten i Attilde Labs. Säljförfrågningar besvaras inte.",
     "name": "Namn",
-    "company": "Företag",
+    "company": "Företag (frivilligt)",
     "email": "E-post",
     "topic": "Ämne",
     "topicPlaceholder": "Välj område",
@@ -230,6 +230,10 @@
         "label": "AI i drift"
       },
       {
+        "id": "labs",
+        "label": "Attilde Labs"
+      },
+      {
         "id": "other",
         "label": "Annat"
       }
@@ -237,9 +241,9 @@
     "message": "Dina funderingar och frågor",
     "send": "Skicka",
     "sending": "Skickar…",
-    "sent": "Tack! Din förfrågan är skickad.",
+    "sent": "Tack! Ditt meddelande är skickat.",
     "error": "Det gick inte att skicka. Kontrollera fälten och försök igen.",
-    "privacy": "Uppgifterna används bara för att svara på din förfrågan.",
+    "privacy": "Uppgifterna används bara för att svara på ditt meddelande.",
     "honeypot": "Lämna tomt"
   },
   "notFound": {

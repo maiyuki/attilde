@@ -5,10 +5,10 @@ import { SESv2Client, SendEmailCommand } from "@aws-sdk/client-sesv2";
 const ses = new SESv2Client({});
 const { RECIPIENT, SENDER, ALLOWED_ORIGINS } = process.env;
 const origins = ALLOWED_ORIGINS.split(",");
-const TOPICS = ["advisory", "cloud", "devops", "ai", "other"];
+const TOPICS = ["advisory", "cloud", "devops", "ai", "labs", "other"];
 const TOPIC_NAMES = {
   advisory: "Rådgivning och planering", cloud: "Molninfrastruktur", devops: "DevOps och automation",
-  ai: "AI i drift", other: "Annat uppdrag",
+  ai: "AI i drift", labs: "Attilde Labs", other: "Annat",
 };
 const MIN_SECONDS = 4; // nobody fills in the form faster than this
 const MAX_LINKS = 2; // sales spam is usually full of links
@@ -41,11 +41,11 @@ export async function handler(event) {
   if (clean(data.website, 200) || !(age >= MIN_SECONDS && age < 86400)) return back(200);
 
   const name = oneLine(clean(data.name, 100));
-  const company = oneLine(clean(data.company, 150));
+  const company = oneLine(clean(data.company, 150)); // optional
   const email = clean(data.email, 200);
   const topic = TOPICS.includes(data.topic) ? data.topic : "";
   const message = clean(data.message, 4000);
-  if (!name || !company || !isEmail(email) || !topic || message.length < 10) return back(400);
+  if (!name || !isEmail(email) || !topic || message.length < 10) return back(400);
   if ((message.match(/https?:\/\/|www\./gi) ?? []).length > MAX_LINKS) return back(200);
 
   await ses.send(new SendEmailCommand({
@@ -53,9 +53,9 @@ export async function handler(event) {
     Destination: { ToAddresses: [RECIPIENT] },
     ReplyToAddresses: [email],
     Content: { Simple: {
-      Subject: { Data: `[Förfrågan] ${TOPIC_NAMES[topic]} – ${company}`, Charset: "UTF-8" },
+      Subject: { Data: `[Förfrågan] ${TOPIC_NAMES[topic]} – ${company || name}`, Charset: "UTF-8" },
       Body: { Text: { Charset: "UTF-8", Data:
-        `Namn: ${name}\nFöretag: ${company}\nE-post: ${email}\nGäller: ${TOPIC_NAMES[topic]}\nSpråk på sidan: ${data.lang === "en" ? "engelska" : "svenska"}\n\n${message}\n` } },
+        `Namn: ${name}\nFöretag: ${company || "-"}\nE-post: ${email}\nGäller: ${TOPIC_NAMES[topic]}\nSpråk på sidan: ${data.lang === "en" ? "engelska" : "svenska"}\n\n${message}\n` } },
     } },
   }));
   console.log(JSON.stringify({ sent: true, topic })); // no personal data in logs

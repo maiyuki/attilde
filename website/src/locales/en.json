@@ -208,7 +208,7 @@
     "title": "Contact",
     "note": "This form is for enquiries about engagements and feedback on the projects in Attilde Labs. Sales enquiries will not be answered.",
     "name": "Name",
-    "company": "Company",
+    "company": "Company (optional)",
     "email": "Email",
     "topic": "Topic",
     "topicPlaceholder": "Choose an area",
@@ -230,6 +230,10 @@
         "label": "AI in production"
       },
       {
+        "id": "labs",
+        "label": "Attilde Labs"
+      },
+      {
         "id": "other",
         "label": "Other"
       }
@@ -237,9 +241,9 @@
     "message": "Your thoughts and questions",
     "send": "Send",
     "sending": "Sending…",
-    "sent": "Thank you! Your enquiry has been sent.",
+    "sent": "Thank you! Your message has been sent.",
     "error": "The enquiry could not be sent. Check the fields and try again.",
-    "privacy": "Your details are only used to reply to your enquiry.",
+    "privacy": "Your details are only used to reply to your message.",
     "honeypot": "Leave empty"
   },
   "notFound": {
