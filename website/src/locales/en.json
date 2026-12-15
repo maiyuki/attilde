@@ -64,14 +64,14 @@
         "text": "The team took over responsibility for the platform where the group’s development teams build and ship code. Upgrades, monitoring and security are managed as code, and new AI tools for developers were introduced step by step."
       },
       {
-        "sector": "Digital healthcare",
-        "title": "A platform for a fast-growing company",
-        "text": "A small platform team supporting around 200 developers. By the end of the engagement every deployment was automated, with monitoring, on-call and incident routines in place."
-      },
-      {
         "sector": "Retail",
         "title": "A new delivery toolchain where operations cannot stop",
         "text": "Introducing a new platform for code and delivery in a hybrid on-premises and cloud environment, where availability matters around the clock."
+      },
+      {
+        "sector": "Vocational education",
+        "title": "A hands-on course in virtualisation and cloud",
+        "text": "Teaching and hands-on exercises in a higher vocational course, together with other instructors. The students worked with Linux, OpenStack, containers and infrastructure as code."
       }
     ],
     "industries": {

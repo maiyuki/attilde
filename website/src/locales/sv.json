@@ -64,14 +64,14 @@
         "text": "Teamet tog över ansvaret för plattformen där koncernens utvecklingsteam bygger och levererar kod. Uppgraderingar, övervakning och säkerhet sköts som kod, och nya AI-verktyg för utvecklarna infördes steg för steg."
       },
       {
-        "sector": "Digital vård",
-        "title": "Plattform för ett bolag i snabb tillväxt",
-        "text": "Ett litet plattformsteam som stöttade omkring 200 utvecklare. Vid uppdragets slut var alla driftsättningar automatiserade, och övervakning, jour och rutiner för incidenter var på plats."
-      },
-      {
         "sector": "Detaljhandel",
         "title": "Ny leveranskedja där driften inte får stanna",
         "text": "Införande av en ny plattform för kod och leveranser i en blandad miljö med egen drift och moln, där tillgängligheten är avgörande dygnet runt."
+      },
+      {
+        "sector": "Yrkesutbildning",
+        "title": "Praktisk kurs i virtualisering och moln",
+        "text": "Undervisning och praktiska övningar i en yrkeshögskolekurs, tillsammans med andra utbildare. De studerande arbetade med Linux, OpenStack, containrar och infrastruktur som kod."
       }
     ],
     "industries": {
