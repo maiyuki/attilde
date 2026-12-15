@@ -93,6 +93,24 @@ h2 { font-size: clamp(2.25rem, 4vw, 4.25rem); font-weight: 620; line-height: 1.0
 .project-background ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
 .project-background li { padding: .3rem .6rem; border: 1px solid var(--line); border-radius: .4rem; color: var(--muted); font-size: .875rem; line-height: 1.35; }
 
+.tools { background: var(--cream); color: var(--ink); }
+.tools p { color: var(--muted); font-size: 1.0625rem; }
+.tools h3 { font-size: 1.35rem; font-weight: 640; line-height: 1.25; letter-spacing: -.03em; }
+.tool-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.2rem, 3vw, 2.4rem); margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.tool-steps li { padding-top: 1rem; border-top: 1px solid var(--line); counter-increment: step; }
+.tool-steps h3::before { content: counter(step) "."; margin-right: .4rem; color: var(--bronze); }
+.tool-steps p { margin-top: .4rem; }
+.tool-cards { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 3vw, 2rem); margin-top: clamp(1.9rem, 3.8vw, 3.2rem); }
+.tool-cards article { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 1rem; background: var(--sand); }
+.tool-cards h3 { margin: 1.1rem 0 .45rem; font-size: 1.75rem; }
+.tools .tool-status { font-size: .94rem; line-height: 1.5; }
+.tool-status strong { margin-right: .5rem; padding: .25rem .6rem; border-radius: .4rem; color: var(--cream); background: var(--bronze); font-size: .875rem; font-weight: 650; white-space: nowrap; }
+.tool-link { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: auto; padding-top: .6rem; color: var(--bronze); font-weight: 650; text-underline-offset: .25em; }
+.tool-link:hover { color: var(--ink); }
+.tool-feedback { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; margin-top: clamp(1.9rem, 3.8vw, 3.2rem); }
+.tool-feedback p { margin-top: .4rem; max-width: 44rem; }
+.tool-feedback .button { flex: none; }
+
 .collaboration { background: #2b241f; color: var(--cream); }
 .collaboration-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 3vw, 2rem); }
 .collaboration p { color: #e4d8cf; font-size: 1.0625rem; }
@@ -145,11 +163,29 @@ a.project-logo:hover { opacity: .85; }
 .form-status { color: var(--soft); font-weight: 600; }
 .form-status.is-error { color: #f0a58f; }
 .form-privacy { color: var(--soft); font-size: .85rem; }
-.about-layout { display: grid; grid-template-columns: .75fr 1fr; gap: clamp(2rem, 7vw, 7rem); align-items: center; }
+.about-layout { --about-gap: clamp(2rem, 7vw, 7rem); display: grid; grid-template-columns: .75fr 1fr; gap: 1.25rem var(--about-gap); align-items: center; }
 .about-portrait { width: 100%; height: auto; aspect-ratio: 1.08; object-fit: cover; object-position: 70% center; border-radius: 2.5rem 1rem 2.5rem 1rem; }
 .about-signature { display: block; margin-top: .9rem; width: 5.25rem; height: auto; }
 .about-skyline { margin-top: 1.4rem; width: min(100%, 34rem); height: auto; }
 .about-copy > p:not(.eyebrow) { margin-top: 1rem; max-width: 36rem; }
+.about-more { grid-column: 1 / -1; }
+/* Discreet: a small text link that lines up with the text column, above content in full width. */
+.about-more summary { display: flex; align-items: center; width: fit-content; min-height: 2.75rem; margin-left: calc((100% - var(--about-gap)) * .75 / 1.75 + var(--about-gap)); color: var(--muted); font-size: .94rem; cursor: pointer; list-style: none; }
+.about-more summary::-webkit-details-marker { display: none; }
+.about-more summary::after { content: ""; flex: none; width: .4rem; height: .4rem; margin: -.2rem 0 0 .55rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+.about-more[open] summary::after { margin-top: .2rem; transform: rotate(225deg); }
+.about-more summary:hover { color: var(--bronze); }
+.about-more summary:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.about-more-content { display: grid; grid-template-columns: .75fr 1fr; gap: 2rem var(--about-gap); padding-top: 1.5rem; }
+.about-more-text p { color: var(--muted); font-size: 1.0625rem; }
+.about-more-text p + p { margin-top: 1rem; }
+.about-more h3 { font-size: 1.2rem; font-weight: 640; }
+.education { margin: .6rem 0 0; padding: 0; list-style: none; }
+.education li { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; padding-block: .7rem; line-height: 1.45; }
+.education li + li { border-top: 1px solid var(--line); }
+.education strong { display: block; font-weight: 600; }
+.education span { color: var(--muted); }
+.education .education-years { color: var(--bronze); font-weight: 600; }
 .about-copy code { color: var(--bronze); font-weight: 700; font-size: 1.15em; }
 
 .footer-layout { display: grid; justify-items: center; gap: .9rem; padding-block: 2.2rem 2.4rem; color: var(--soft); font-size: .875rem; text-align: center; }
@@ -173,6 +209,7 @@ a.project-logo:hover { opacity: .85; }
 }
 @media (max-width: 52rem) {
   :root { --frame: calc(100% - 3.5rem); }
+  .main-nav .nav-wide { display: none; } /* the menu only has room for five links here */
   .hero { grid-template-columns: 1fr; gap: 2rem; }
   .hero h1 { max-width: 40rem; font-size: clamp(3rem, 8.5vw, 5.25rem); }
   .hero-photo { min-height: 0; max-height: 29rem; aspect-ratio: 1.65; }
@@ -182,8 +219,13 @@ a.project-logo:hover { opacity: .85; }
   .project-examples article { grid-template-columns: 1fr; gap: .55rem; }
   .project-examples article > p { max-width: 36rem; }
   .project-background { grid-template-columns: 1fr; }
+  .tool-steps, .tool-cards { grid-template-columns: 1fr; }
+  .tool-feedback { flex-direction: column; align-items: flex-start; }
   .collaboration-layout { grid-template-columns: 1fr; }
-  .about-layout { grid-template-columns: 1fr; }
+  .about-layout, .about-more-content { grid-template-columns: 1fr; }
+  .about-layout { row-gap: var(--about-gap); }
+  .about-more { margin-top: calc(1rem - var(--about-gap)); }
+  .about-more summary { margin-left: 0; }
   .about-portrait { width: min(100%, 28rem); }
 }
 @media (max-width: 46rem) {

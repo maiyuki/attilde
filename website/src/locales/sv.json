@@ -19,6 +19,7 @@
   "nav": {
     "services": "Tjänster",
     "projects": "Projekt",
+    "tools": "Egna projekt",
     "partners": "Samarbeten",
     "about": "Om Attilde",
     "contact": "Kontakt"
@@ -98,6 +99,47 @@
       ]
     }
   },
+  "tools": {
+    "title": "Egna projekt",
+    "intro": "Utöver rådgivning och tekniskt arbete hos kund identifierar Attilde områden som kan behöva en lösning med hjälp av teknik, och driver egna projekt kring dem.",
+    "steps": [
+      {
+        "title": "Behov",
+        "text": "Ett område där en lösning som är enkel att förstå och använda skulle underlätta arbetet."
+      },
+      {
+        "title": "Proof of concept",
+        "text": "En första version byggs, så att idén kan testas i praktiken."
+      },
+      {
+        "title": "Fortsatt utveckling",
+        "text": "Om behovet visar sig finnas hos fler tar Attilde projektet vidare."
+      }
+    ],
+    "items": [
+      {
+        "name": "Holger",
+        "stage": "Proof of concept",
+        "status": "Redo att testas",
+        "text": "Visar tillverkare och partihandlare hur mycket pengar som är bundna i lagret och vilka artiklar de bör granska först.",
+        "link": "Testa Holger",
+        "url": "https://holger.attilde.com/"
+      },
+      {
+        "name": "REMAINDR",
+        "stage": "Beta",
+        "status": "Har riktiga användare",
+        "text": "Samlar lektionsplaner, träningsvideor och närvaro på ett ställe, för kursledare och deras elever.",
+        "link": "Besök REMAINDR",
+        "url": "https://remaindr.se/"
+      }
+    ],
+    "feedback": {
+      "title": "Feedback uppskattas",
+      "text": "Testa gärna och berätta vad som fungerar, vad som saknas och om lösningen är till nytta för dig eller någon annan. Finns det intresse för att ta ett projekt vidare planerar Attilde nästa steg.",
+      "cta": "Ge feedback"
+    }
+  },
   "partners": {
     "title": "Samarbeten",
     "intro": "Attilde samarbetar med andra specialister när uppdraget behöver kompletterande kompetens.",
@@ -114,11 +156,57 @@
       "Namnet Attilde kommer från tecknet <code>~</code>, som i Linux-terminalen och andra Unix-system står för användarens hemmapp."
     ],
     "portraitAlt": "Porträtt av Mai",
-    "skylineAlt": "Illustration av Stockholms stadssiluett"
+    "skylineAlt": "Illustration av Stockholms stadssiluett",
+    "more": {
+      "summary": "Mer om Mai",
+      "paragraphs": [
+        "Mai har arbetat i många branscher sedan tonåren. Det har gett en bred förståelse för de utmaningar som olika verksamheter möter.",
+        "Därifrån kommer intresset för att bygga stabila grunder att stå på, så att andra kan fortsätta göra det de är bra på. Det är något som ger henne glädje, och det ledde vidare till molninfrastruktur, CI/CD, DevOps och teknisk rådgivning.",
+        "Kunskaperna går att använda i många olika branscher, och det är nyfikenheten som driver henne."
+      ],
+      "educationTitle": "Utbildningar och certifieringar",
+      "education": [
+        {
+          "years": "2026",
+          "title": "Fördjupad utveckling, grupp och ledarskap (FUGL)",
+          "school": "Försvarshögskolan"
+        },
+        {
+          "years": "2025",
+          "title": "Utveckling, grupp och ledarskap (UGL)",
+          "school": "Försvarshögskolan"
+        },
+        {
+          "years": "2018–2023",
+          "title": "System och moln – Red Hat, AWS, Kubernetes och Cisco",
+          "school": "Utbildningar och certifieringar"
+        },
+        {
+          "years": "2017",
+          "title": "Programmering – C# .NET Accelerated Learning",
+          "school": "Academy, Stockholm"
+        },
+        {
+          "years": "2012",
+          "title": "Management & Communication",
+          "school": "Korea University"
+        },
+        {
+          "years": "2009–2012",
+          "title": "Kandidatexamen, webbutveckling och grafisk design",
+          "school": "Jönköpings Tekniska Högskola"
+        },
+        {
+          "years": "2008–2009",
+          "title": "Interaktiva digitala medier",
+          "school": "Växjö universitet / Linnéuniversitetet"
+        }
+      ]
+    }
   },
   "contact": {
     "title": "Kontakt",
-    "note": "Formuläret är för förfrågningar om uppdrag. Säljförfrågningar besvaras inte.",
+    "note": "Formuläret är för förfrågningar om uppdrag och feedback på Attildes egna projekt. Säljförfrågningar besvaras inte.",
     "name": "Namn",
     "company": "Företag",
     "email": "E-post",

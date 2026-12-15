@@ -19,6 +19,7 @@
   "nav": {
     "services": "Services",
     "projects": "Projects",
+    "tools": "In-house",
     "partners": "Partners",
     "about": "About",
     "contact": "Contact"
@@ -98,6 +99,47 @@
       ]
     }
   },
+  "tools": {
+    "title": "In-house projects",
+    "intro": "Alongside advisory and technical work for clients, Attilde identifies areas that may need a solution built on technology, and runs its own projects around them.",
+    "steps": [
+      {
+        "title": "Need",
+        "text": "An area where a solution that is easy to understand and use would make the work easier."
+      },
+      {
+        "title": "Proof of concept",
+        "text": "A first version is built, so the idea can be tested in practice."
+      },
+      {
+        "title": "Further development",
+        "text": "If more people turn out to have the same need, Attilde takes the project further."
+      }
+    ],
+    "items": [
+      {
+        "name": "Holger",
+        "stage": "Proof of concept",
+        "status": "Ready to test",
+        "text": "Shows manufacturers and wholesalers how much money is tied up in stock and which items to review first. In Swedish.",
+        "link": "Try Holger",
+        "url": "https://holger.attilde.com/"
+      },
+      {
+        "name": "REMAINDR",
+        "stage": "Beta",
+        "status": "Has real users",
+        "text": "Keeps lesson plans, training videos and attendance in one place, for instructors and their students.",
+        "link": "Visit REMAINDR",
+        "url": "https://remaindr.se/"
+      }
+    ],
+    "feedback": {
+      "title": "Feedback is appreciated",
+      "text": "Try them out and share what works, what is missing and whether the solution is useful to you or someone else. If there is interest in taking a project further, Attilde plans the next step.",
+      "cta": "Give feedback"
+    }
+  },
   "partners": {
     "title": "Partnerships",
     "intro": "Attilde works with other specialists when an engagement calls for additional expertise.",
@@ -114,11 +156,57 @@
       "The name Attilde comes from the symbol <code>~</code>, which stands for the user’s home directory in the Linux terminal and other Unix systems."
     ],
     "portraitAlt": "Portrait of Mai",
-    "skylineAlt": "Illustration of the Stockholm skyline"
+    "skylineAlt": "Illustration of the Stockholm skyline",
+    "more": {
+      "summary": "More about Mai",
+      "paragraphs": [
+        "Mai has worked in many industries since her teens. That has given her a broad understanding of the challenges different organisations face.",
+        "It is also where her interest in building stable foundations comes from, so that others can keep doing what they are good at. It is something that brings her joy, and it led to cloud infrastructure, CI/CD, DevOps and technical advice.",
+        "The knowledge can be applied in many different industries, and curiosity is what drives her."
+      ],
+      "educationTitle": "Education and certifications",
+      "education": [
+        {
+          "years": "2026",
+          "title": "Advanced Development, Group and Leadership (FUGL)",
+          "school": "Swedish Defence University"
+        },
+        {
+          "years": "2025",
+          "title": "Development, Group and Leadership (UGL)",
+          "school": "Swedish Defence University"
+        },
+        {
+          "years": "2018–2023",
+          "title": "Systems and cloud – Red Hat, AWS, Kubernetes and Cisco",
+          "school": "Courses and certifications"
+        },
+        {
+          "years": "2017",
+          "title": "Programming – C# .NET Accelerated Learning",
+          "school": "Academy, Stockholm"
+        },
+        {
+          "years": "2012",
+          "title": "Management & Communication",
+          "school": "Korea University"
+        },
+        {
+          "years": "2009–2012",
+          "title": "Bachelor’s degree, web development and graphic design",
+          "school": "School of Engineering, Jönköping"
+        },
+        {
+          "years": "2008–2009",
+          "title": "Interactive digital media",
+          "school": "Växjö University / Linnaeus University"
+        }
+      ]
+    }
   },
   "contact": {
     "title": "Contact",
-    "note": "This form is for enquiries about engagements. Sales enquiries will not be answered.",
+    "note": "This form is for enquiries about engagements and feedback on Attilde’s in-house projects. Sales enquiries will not be answered.",
     "name": "Name",
     "company": "Company",
     "email": "Email",
@@ -143,7 +231,7 @@
       },
       {
         "id": "other",
-        "label": "Other engagement"
+        "label": "Other"
       }
     ],
     "message": "Your thoughts and questions",

@@ -23,6 +23,7 @@
       <nav class="main-nav" aria-label="{{a11y.mainNav}}">
         <a href="#tjanster">{{nav.services}}</a>
         <a href="#projekt">{{nav.projects}}</a>
+        <a class="nav-wide" href="#egna-projekt">{{nav.tools}}</a>
         <a href="#samarbeten">{{nav.partners}}</a>
         <a href="#om">{{nav.about}}</a>
         <a href="#kontakt">{{nav.contact}}</a>
@@ -108,6 +109,40 @@
         </div>
       </section>
 
+      <section class="tools" id="egna-projekt" aria-labelledby="egna-projekt-rubrik">
+        <div class="frame section-space">
+          <div class="section-intro">
+            <h2 id="egna-projekt-rubrik">{{tools.title}}</h2>
+            <p>{{tools.intro}}</p>
+          </div>
+          <ol class="tool-steps">
+{{#each tools.steps}}
+            <li>
+              <h3>{{title}}</h3>
+              <p>{{text}}</p>
+            </li>
+{{/each}}
+          </ol>
+          <div class="tool-cards">
+{{#each tools.items}}
+            <article>
+              <p class="tool-status"><strong>{{stage}}</strong> {{status}}</p>
+              <h3>{{name}}</h3>
+              <p>{{text}}</p>
+              <a class="tool-link" href="{{url}}">{{link}}</a>
+            </article>
+{{/each}}
+          </div>
+          <div class="tool-feedback">
+            <div>
+              <h3>{{tools.feedback.title}}</h3>
+              <p>{{tools.feedback.text}}</p>
+            </div>
+            <a class="button button-main" href="#kontakt">{{tools.feedback.cta}}</a>
+          </div>
+        </div>
+      </section>
+
       <section class="collaboration" id="samarbeten" aria-labelledby="samarbeten-rubrik">
         <div class="frame section-space">
           <div class="section-intro">
@@ -145,6 +180,24 @@
             <img class="about-signature" src="{{root}}images/signature.svg" width="448" height="276" alt="" loading="lazy">
             <img class="about-skyline" src="{{root}}images/stockholm.svg" width="674" height="203" alt="{{about.skylineAlt}}" loading="lazy">
           </div>
+          <details class="about-more">
+            <summary>{{about.more.summary}}</summary>
+            <div class="about-more-content">
+              <div class="about-more-text">
+{{#each about.more.paragraphs}}
+                <p>{{.}}</p>
+{{/each}}
+              </div>
+              <div>
+                <h3>{{about.more.educationTitle}}</h3>
+                <ul class="education">
+{{#each about.more.education}}
+                  <li><span class="education-years">{{years}}</span><div><strong>{{title}}</strong><span>{{school}}</span></div></li>
+{{/each}}
+                </ul>
+              </div>
+            </div>
+          </details>
         </div>
       </section>
 
