@@ -68,6 +68,10 @@
             </article>
 {{/each}}
           </div>
+          <div class="service-ways">
+            <h3>{{services.waysTitle}}</h3>
+            <p>{{services.waysText}}</p>
+          </div>
         </div>
       </section>
 
@@ -83,7 +87,8 @@
           <div class="project-examples">
 {{#each projects.items}}
             <article>
-              <div><p class="project-sector">{{sector}}</p><h3>{{title}}</h3></div>
+              <p class="project-sector">{{sector}}</p>
+              <h3>{{title}}</h3>
               <p>{{text}}</p>
             </article>
 {{/each}}
@@ -105,21 +110,22 @@
             <h2 id="labs-rubrik">{{tools.title}}</h2>
             <p>{{tools.intro}}</p>
           </div>
-          <ol class="tool-steps">
-{{#each tools.steps}}
-            <li>
-              <h3>{{title}}</h3>
-              <p>{{text}}</p>
-            </li>
-{{/each}}
-          </ol>
           <div class="tool-cards">
 {{#each tools.items}}
             <article>
-              <p class="tool-status"><strong>{{stage}}</strong> {{status}}</p>
-              <h3>{{name}}</h3>
-              <p>{{text}}</p>
-              <a class="tool-link" href="{{url}}">{{link}}</a>
+              <div class="tool-body">
+                <div class="tool-heading">
+                  <h3>{{name}}</h3>
+                  <p class="tool-status"><span class="visually-hidden">{{stage}}:</span> {{status}}</p>
+                </div>
+                <p class="tool-summary">{{summary}}</p>
+                <ol class="tool-stages at-{{stageId}}" aria-hidden="true"><li>{{tools.stages.need}}</li><li>{{tools.stages.poc}}</li><li>{{tools.stages.beta}}</li></ol>
+                <dl>
+                  <div><dt>{{tools.problemLabel}}</dt><dd>{{problem}}</dd></div>
+                  <div><dt>{{tools.solutionLabel}}</dt><dd>{{solution}}</dd></div>
+                </dl>
+                <a class="tool-link" href="{{url}}">{{link}}</a>
+              </div>
             </article>
 {{/each}}
           </div>
@@ -164,6 +170,11 @@
           <div class="about-copy">
             <p class="eyebrow">{{about.eyebrow}}</p>
             <h2 id="om-rubrik">{{about.title}}</h2>
+            <dl class="about-facts">
+{{#each about.facts}}
+              <div><dt>{{label}}</dt><dd>{{year}}</dd></div>
+{{/each}}
+            </dl>
 {{#each about.paragraphs}}
             <p>{{{.}}}</p>
 {{/each}}

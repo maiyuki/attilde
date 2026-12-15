@@ -35,7 +35,7 @@
   },
   "services": {
     "title": "Tjänster",
-    "intro": "Attilde ger råd, planerar och bygger, från val av teknik till lösning i drift. Bolaget kan hjälpa inför ett beslut, förstärka arbetet i en befintlig miljö eller ta ansvar för en avgränsad leverans. Medan något byggs sköter Attilde även driften.",
+    "intro": "Attilde ger råd, planerar och bygger, från val av teknik till lösning i drift.",
     "items": [
       {
         "id": "cloud",
@@ -52,26 +52,31 @@
         "title": "AI i drift",
         "text": "Plattformar där AI-modeller och agenter körs säkert, och AI-verktyg som utvecklingsteamen kan lita på."
       }
-    ]
+    ],
+    "waysTitle": "Så kan Attilde hjälpa till",
+    "waysText": "Bolaget kan hjälpa inför ett beslut, förstärka arbetet i en befintlig miljö eller ta ansvar för en avgränsad leverans. Medan något byggs sköter Attilde även driften."
   },
   "projects": {
     "title": "Projekt",
     "intro": "Ett urval av arbete för kund inom molninfrastruktur, DevOps och automation.",
     "items": [
       {
+        "id": "platform",
         "sector": "Fordonsindustri",
         "title": "Gemensam kodplattform för en hel koncern",
-        "text": "Teamet tog över ansvaret för plattformen där koncernens utvecklingsteam bygger och levererar kod. Uppgraderingar, övervakning och säkerhet sköts som kod, och nya AI-verktyg för utvecklarna infördes steg för steg."
+        "text": "Teamet tog över plattformen där koncernens utvecklingsteam bygger och levererar kod, och införde nya AI-verktyg steg för steg."
       },
       {
+        "id": "delivery",
         "sector": "Detaljhandel",
         "title": "Ny leveranskedja där driften inte får stanna",
-        "text": "Införande av en ny plattform för kod och leveranser i en blandad miljö med egen drift och moln, där tillgängligheten är avgörande dygnet runt."
+        "text": "En ny plattform för kod och leveranser, där tillgängligheten är avgörande dygnet runt."
       },
       {
+        "id": "course",
         "sector": "Yrkesutbildning",
         "title": "Praktisk kurs i virtualisering och moln",
-        "text": "Undervisning och praktiska övningar i en yrkeshögskolekurs, tillsammans med andra utbildare. De studerande arbetade med Linux, OpenStack, containrar och infrastruktur som kod."
+        "text": "Undervisning och övningar i en yrkeshögskolekurs, tillsammans med andra utbildare."
       }
     ],
     "tech": {
@@ -90,34 +95,28 @@
   "tools": {
     "title": "Attilde Labs",
     "intro": "Utöver rådgivning och tekniskt arbete hos kund identifierar Attilde områden som kan behöva en lösning med hjälp av teknik, och driver egna projekt kring dem.",
-    "steps": [
-      {
-        "title": "Behov",
-        "text": "Ett område där en lösning som är enkel att förstå och använda skulle underlätta arbetet."
-      },
-      {
-        "title": "Proof of concept",
-        "text": "En första version byggs, så att idén kan testas i praktiken."
-      },
-      {
-        "title": "Fortsatt utveckling",
-        "text": "Om behovet visar sig finnas hos fler tar Attilde projektet vidare."
-      }
-    ],
     "items": [
       {
+        "id": "holger",
         "name": "Holger",
+        "stageId": "poc",
         "stage": "Proof of concept",
         "status": "Redo att testas",
-        "text": "Visar tillverkare och partihandlare hur mycket pengar som är bundna i lagret och vilka artiklar de bör granska först.",
+        "summary": "Ett verktyg för lageranalys hos tillverkare och partihandlare.",
+        "problem": "Ett för stort lager binder kapital, och ett för litet gör att varor kan ta slut.",
+        "solution": "Jämför lagret med liknande företag och visar vilka artiklar som bör granskas först.",
         "link": "Testa Holger",
         "url": "https://holger.attilde.com/"
       },
       {
+        "id": "remaindr",
         "name": "REMAINDR",
+        "stageId": "beta",
         "stage": "Beta",
         "status": "Har riktiga användare",
-        "text": "Samlar lektionsplaner, träningsvideor och närvaro på ett ställe, för kursledare och deras elever.",
+        "summary": "Träningsassistans för både kursledare och elev.",
+        "problem": "Planering, kursmaterial och närvaro hamnar lätt i olika verktyg.",
+        "solution": "En kursportal som samlar allt, så att kursledaren kan återanvända sina upplägg och eleven kan repetera mellan passen.",
         "link": "Besök REMAINDR",
         "url": "https://remaindr.se/"
       }
@@ -126,7 +125,14 @@
       "title": "Feedback uppskattas",
       "text": "Testa gärna och berätta vad som fungerar, vad som saknas och om lösningen är till nytta för dig eller någon annan. Finns det intresse för att ta ett projekt vidare planerar Attilde nästa steg.",
       "cta": "Ge feedback"
-    }
+    },
+    "stages": {
+      "need": "Behov",
+      "poc": "Proof of concept",
+      "beta": "Beta"
+    },
+    "problemLabel": "Problemet",
+    "solutionLabel": "Lösningen"
   },
   "partners": {
     "title": "Samarbeten",
@@ -139,7 +145,6 @@
     "title": "Mai driver Attilde",
     "paragraphs": [
       "Mai är senior IT-konsult och kombinerar rådgivning med eget tekniskt arbete, från arkitektur och planering till att bygga och driftsätta lösningar.",
-      "Hon är en rutinerad konsult som har arbetat med IT sedan 2017 och drivit Attilde sedan 2022. Större delen av yrkeslivet har handlat om projekt och leveranser, i många olika roller och branscher. Det ger förståelse för helheten och ödmjukhet inför uppgiften, och kunderna får mer än en typisk IT-konsult.",
       "Hon har också erfarenhet av att undervisa och ta fram praktiska övningar för yrkeshögskolor.",
       "Namnet Attilde kommer från tecknet <code>~</code>, som i Linux-terminalen och andra Unix-system står för användarens hemmapp."
     ],
@@ -150,6 +155,7 @@
       "paragraphs": [
         "Mai har arbetat i många branscher sedan tonåren. Det har gett en bred förståelse för de utmaningar som olika verksamheter möter.",
         "Därifrån kommer intresset för att bygga stabila grunder att stå på, så att andra kan fortsätta göra det de är bra på. Det är något som ger henne glädje, och det ledde vidare till molninfrastruktur, CI/CD, DevOps och teknisk rådgivning.",
+        "Större delen av yrkeslivet har handlat om projekt och leveranser, i många olika roller och branscher. Det ger förståelse för helheten och ödmjukhet inför uppgiften, och kunderna får mer än en typisk IT-konsult.",
         "Kunskaperna går att använda i många olika branscher, och det är nyfikenheten och förmågan att tänka ett steg längre som driver henne."
       ],
       "educationTitle": "Utbildningar och certifieringar",
@@ -190,7 +196,17 @@
           "school": "Växjö universitet / Linnéuniversitetet"
         }
       ]
-    }
+    },
+    "facts": [
+      {
+        "year": "2017",
+        "label": "Arbetar med IT sedan"
+      },
+      {
+        "year": "2022",
+        "label": "Driver Attilde sedan"
+      }
+    ]
   },
   "contact": {
     "title": "Kontakt",

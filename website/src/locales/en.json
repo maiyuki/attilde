@@ -35,7 +35,7 @@
   },
   "services": {
     "title": "Services",
-    "intro": "Attilde advises, plans and builds, from choosing technology to a solution in production. It can help you make a technical decision, support an existing platform or take responsibility for a defined piece of work. While something is being built, Attilde also runs it.",
+    "intro": "Attilde advises, plans and builds, from choosing technology to a solution in production.",
     "items": [
       {
         "id": "cloud",
@@ -52,26 +52,31 @@
         "title": "AI in production",
         "text": "Platforms where AI models and agents run securely, and AI tools that development teams can rely on."
       }
-    ]
+    ],
+    "waysTitle": "How Attilde can help",
+    "waysText": "It can help you make a technical decision, support an existing platform or take responsibility for a defined piece of work. While something is being built, Attilde also runs it."
   },
   "projects": {
     "title": "Projects",
     "intro": "Selected client work in cloud infrastructure, DevOps and automation.",
     "items": [
       {
+        "id": "platform",
         "sector": "Automotive",
         "title": "A shared code platform for an entire group",
-        "text": "The team took over responsibility for the platform where the group’s development teams build and ship code. Upgrades, monitoring and security are managed as code, and new AI tools for developers were introduced step by step."
+        "text": "The team took over the platform where the group’s development teams build and ship code, and introduced new AI tools step by step."
       },
       {
+        "id": "delivery",
         "sector": "Retail",
         "title": "A new delivery toolchain where operations cannot stop",
-        "text": "Introducing a new platform for code and delivery in a hybrid on-premises and cloud environment, where availability matters around the clock."
+        "text": "A new platform for code and delivery, where availability matters around the clock."
       },
       {
+        "id": "course",
         "sector": "Vocational education",
         "title": "A hands-on course in virtualisation and cloud",
-        "text": "Teaching and hands-on exercises in a higher vocational course, together with other instructors. The students worked with Linux, OpenStack, containers and infrastructure as code."
+        "text": "Teaching and exercises in a higher vocational course, together with other instructors."
       }
     ],
     "tech": {
@@ -90,34 +95,28 @@
   "tools": {
     "title": "Attilde Labs",
     "intro": "Alongside advisory and technical work for clients, Attilde identifies areas that may need a solution built on technology, and runs its own projects around them.",
-    "steps": [
-      {
-        "title": "Need",
-        "text": "An area where a solution that is easy to understand and use would make the work easier."
-      },
-      {
-        "title": "Proof of concept",
-        "text": "A first version is built, so the idea can be tested in practice."
-      },
-      {
-        "title": "Further development",
-        "text": "If more people turn out to have the same need, Attilde takes the project further."
-      }
-    ],
     "items": [
       {
+        "id": "holger",
         "name": "Holger",
+        "stageId": "poc",
         "stage": "Proof of concept",
         "status": "Ready to test",
-        "text": "Shows manufacturers and wholesalers how much money is tied up in stock and which items to review first. In Swedish.",
+        "summary": "A tool for inventory analysis for manufacturers and wholesalers.",
+        "problem": "Too much inventory ties up capital, and too little means items can run out.",
+        "solution": "Compares inventory levels with similar companies and shows which items to review first. In Swedish.",
         "link": "Try Holger",
         "url": "https://holger.attilde.com/"
       },
       {
+        "id": "remaindr",
         "name": "REMAINDR",
+        "stageId": "beta",
         "stage": "Beta",
         "status": "Has real users",
-        "text": "Keeps lesson plans, training videos and attendance in one place, for instructors and their students.",
+        "summary": "Training support for both instructor and student.",
+        "problem": "Planning, course material and attendance easily end up in different tools.",
+        "solution": "A course portal that keeps everything together, so instructors can reuse their plans and students can practise between classes.",
         "link": "Visit REMAINDR",
         "url": "https://remaindr.se/"
       }
@@ -126,7 +125,14 @@
       "title": "Feedback is appreciated",
       "text": "Try them out and share what works, what is missing and whether the solution is useful to you or someone else. If there is interest in taking a project further, Attilde plans the next step.",
       "cta": "Give feedback"
-    }
+    },
+    "stages": {
+      "need": "Need",
+      "poc": "Proof of concept",
+      "beta": "Beta"
+    },
+    "problemLabel": "The problem",
+    "solutionLabel": "The solution"
   },
   "partners": {
     "title": "Partnerships",
@@ -139,7 +145,6 @@
     "title": "Mai runs Attilde",
     "paragraphs": [
       "Mai is a senior IT consultant who combines advisory work with hands-on engineering, from architecture and planning to building and deploying solutions.",
-      "She is an experienced consultant who has worked in IT since 2017 and has run Attilde since 2022. Most of her career has been about projects and delivery, in many different roles and industries. That brings an understanding of the bigger picture and humility towards the task, so clients get more than a typical IT consultant.",
       "She also has experience teaching and developing hands-on exercises for higher vocational education.",
       "The name Attilde comes from the symbol <code>~</code>, which stands for the user’s home directory in the Linux terminal and other Unix systems."
     ],
@@ -150,6 +155,7 @@
       "paragraphs": [
         "Mai has worked in many industries since her teens. That has given her a broad understanding of the challenges different organisations face.",
         "It is also where her interest in building stable foundations comes from, so that others can keep doing what they are good at. It is something that brings her joy, and it led to cloud infrastructure, CI/CD, DevOps and technical advice.",
+        "Most of her career has been about projects and delivery, in many different roles and industries. That brings an understanding of the bigger picture and humility towards the task, so clients get more than a typical IT consultant.",
         "The knowledge can be applied in many different industries, and what drives her is curiosity and the ability to think one step further."
       ],
       "educationTitle": "Education and certifications",
@@ -190,7 +196,17 @@
           "school": "Växjö University / Linnaeus University"
         }
       ]
-    }
+    },
+    "facts": [
+      {
+        "year": "2017",
+        "label": "In IT since"
+      },
+      {
+        "year": "2022",
+        "label": "Running Attilde since"
+      }
+    ]
   },
   "contact": {
     "title": "Contact",
