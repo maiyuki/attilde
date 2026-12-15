@@ -74,18 +74,6 @@
         "text": "Undervisning och praktiska övningar i en yrkeshögskolekurs, tillsammans med andra utbildare. De studerande arbetade med Linux, OpenStack, containrar och infrastruktur som kod."
       }
     ],
-    "industries": {
-      "title": "Urval av branscherfarenheter",
-      "items": [
-        "Detaljhandel",
-        "Digital vård",
-        "Flyg- och rymdteknik",
-        "Fordonsindustri",
-        "Juridisk teknik",
-        "Militär",
-        "Yrkesutbildning"
-      ]
-    },
     "tech": {
       "title": "Urval av teknikområden",
       "items": [

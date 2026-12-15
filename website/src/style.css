@@ -87,7 +87,7 @@ h2 { font-size: clamp(2.25rem, 4vw, 4.25rem); font-weight: 620; line-height: 1.0
 .project-examples article + article { border-top: 1px solid var(--line); }
 .project-examples .project-sector { margin-bottom: .35rem; color: var(--bronze); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .project-examples h3 { font-size: 1.35rem; font-weight: 640; line-height: 1.25; letter-spacing: -.03em; text-wrap: initial; }
-.project-background { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2rem; margin-top: clamp(1.7rem, 3vw, 2.4rem); }
+.project-background { margin-top: clamp(1.7rem, 3vw, 2.4rem); }
 .project-background h3 { margin-bottom: .65rem; font-size: 1.2rem; font-weight: 640; }
 .project-background p { margin-bottom: .75rem; color: var(--muted); }
 .project-background ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
@@ -218,7 +218,6 @@ a.project-logo:hover { opacity: .85; }
   .project-illustration { justify-self: start; max-width: 92%; }
   .project-examples article { grid-template-columns: 1fr; gap: .55rem; }
   .project-examples article > p { max-width: 36rem; }
-  .project-background { grid-template-columns: 1fr; }
   .tool-steps, .tool-cards { grid-template-columns: 1fr; }
   .tool-feedback { flex-direction: column; align-items: flex-start; }
   .collaboration-layout { grid-template-columns: 1fr; }

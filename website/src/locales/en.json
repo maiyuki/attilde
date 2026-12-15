@@ -74,18 +74,6 @@
         "text": "Teaching and hands-on exercises in a higher vocational course, together with other instructors. The students worked with Linux, OpenStack, containers and infrastructure as code."
       }
     ],
-    "industries": {
-      "title": "Selected industry experience",
-      "items": [
-        "Aerospace",
-        "Automotive",
-        "Digital healthcare",
-        "Legal tech",
-        "Military",
-        "Retail",
-        "Vocational education"
-      ]
-    },
     "tech": {
       "title": "Selected technical areas",
       "items": [
