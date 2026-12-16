@@ -1,4 +1,5 @@
 {
   "formEndpoint": "https://4m7tojywhdnezpdwz7fcvuepcy0ajbbm.lambda-url.eu-north-1.on.aws/",
-  "copyrightMinYear": 2027
+  "copyrightMinYear": 2027,
+  "toolStages": { "holger": "poc", "remaindr": "beta" }
 }

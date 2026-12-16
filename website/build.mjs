@@ -39,6 +39,15 @@ for (const locale of locales.slice(1)) {
   }
 }
 
+// Each Labs project gets its stage (track and stamp) from site.json: need, poc, beta or ga.
+for (const { lang, tools } of locales) {
+  for (const item of tools.items) {
+    item.stageId = site.toolStages[item.id];
+    item.stage = tools.stages[item.stageId];
+    if (!item.stage) throw new Error(`${lang}.json: no valid stage for "${item.id}" in site.json`);
+  }
+}
+
 const escape = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 function lookup(stack, path) {

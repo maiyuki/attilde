@@ -115,11 +115,23 @@
             <article>
               <div class="tool-body">
                 <div class="tool-heading">
-                  <h3>{{name}}</h3>
-                  <p class="tool-status"><span class="visually-hidden">{{stage}}:</span> {{status}}</p>
+                  <div>
+                    <h3>{{name}}</h3>
+                    <p class="tool-summary">{{summary}}</p>
+                  </div>
+                  <p class="stamp stamp-{{stageId}}">
+                    <svg viewBox="0 0 120 120" aria-hidden="true">
+                      <circle class="stamp-edge" cx="60" cy="60" r="58"/>
+                      <circle class="stamp-inner" cx="60" cy="60" r="40"/>
+                      <path id="stamp-arc-{{id}}" d="M14.5 60a45.5 45.5 0 0 1 91 0" stroke="none"/>
+                      <text><textPath href="#stamp-arc-{{id}}" startOffset="50%">{{stage.label}}</textPath></text>
+                      <path class="stamp-tilde" d="M51 110.5c2-4.5 5.5-4.5 9-2s7 2.5 9-2"/>
+                    </svg>
+                    <span class="visually-hidden">{{stage.label}}:</span>
+                    <span class="stamp-text">{{stage.stamp}}</span>
+                  </p>
                 </div>
-                <p class="tool-summary">{{summary}}</p>
-                <ol class="tool-stages at-{{stageId}}" aria-hidden="true"><li>{{tools.stages.need}}</li><li>{{tools.stages.poc}}</li><li>{{tools.stages.beta}}</li></ol>
+                <ol class="tool-stages at-{{stageId}}" aria-hidden="true"><li>{{tools.stages.need.label}}</li><li>{{tools.stages.poc.label}}</li><li>{{tools.stages.beta.label}}</li><li>{{tools.stages.ga.label}}</li></ol>
                 <dl>
                   <div><dt>{{tools.problemLabel}}</dt><dd>{{problem}}</dd></div>
                   <div><dt>{{tools.solutionLabel}}</dt><dd>{{solution}}</dd></div>

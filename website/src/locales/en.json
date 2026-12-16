@@ -99,9 +99,6 @@
       {
         "id": "holger",
         "name": "Holger",
-        "stageId": "poc",
-        "stage": "Proof of concept",
-        "status": "Ready to test",
         "summary": "A tool for inventory analysis for manufacturers and wholesalers.",
         "problem": "Too much inventory ties up capital, and too little means items can run out.",
         "solution": "Compares inventory levels with similar companies and shows which items to review first. In Swedish.",
@@ -111,9 +108,6 @@
       {
         "id": "remaindr",
         "name": "REMAINDR",
-        "stageId": "beta",
-        "stage": "Beta",
-        "status": "Has real users",
         "summary": "Training support for both instructor and student.",
         "problem": "Planning, course material and attendance easily end up in different tools.",
         "solution": "A course portal that keeps everything together, so instructors can reuse their plans and students can practise between classes.",
@@ -127,9 +121,10 @@
       "cta": "Give feedback"
     },
     "stages": {
-      "need": "Need",
-      "poc": "Proof of concept",
-      "beta": "Beta"
+      "need": { "label": "Need", "stamp": "Exploring the need" },
+      "poc": { "label": "Proof of concept", "stamp": "Ready to test" },
+      "beta": { "label": "Beta", "stamp": "Has users" },
+      "ga": { "label": "GA", "stamp": "Open to everyone" }
     },
     "problemLabel": "The problem",
     "solutionLabel": "The solution"

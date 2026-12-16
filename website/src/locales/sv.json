@@ -99,9 +99,6 @@
       {
         "id": "holger",
         "name": "Holger",
-        "stageId": "poc",
-        "stage": "Proof of concept",
-        "status": "Redo att testas",
         "summary": "Ett verktyg för lageranalys hos tillverkare och partihandlare.",
         "problem": "Ett för stort lager binder kapital, och ett för litet gör att varor kan ta slut.",
         "solution": "Jämför lagret med liknande företag och visar vilka artiklar som bör granskas först.",
@@ -111,9 +108,6 @@
       {
         "id": "remaindr",
         "name": "REMAINDR",
-        "stageId": "beta",
-        "stage": "Beta",
-        "status": "Har riktiga användare",
         "summary": "Träningsassistans för både kursledare och elev.",
         "problem": "Planering, kursmaterial och närvaro hamnar lätt i olika verktyg.",
         "solution": "En kursportal som samlar allt, så att kursledaren kan återanvända sina upplägg och eleven kan repetera mellan passen.",
@@ -127,9 +121,10 @@
       "cta": "Ge feedback"
     },
     "stages": {
-      "need": "Behov",
-      "poc": "Proof of concept",
-      "beta": "Beta"
+      "need": { "label": "Behov", "stamp": "Behovet utforskas" },
+      "poc": { "label": "Proof of concept", "stamp": "Redo att testas" },
+      "beta": { "label": "Beta", "stamp": "Har användare" },
+      "ga": { "label": "GA", "stamp": "Öppen för alla" }
     },
     "problemLabel": "Problemet",
     "solutionLabel": "Lösningen"
