@@ -109,20 +109,12 @@ h2 { font-size: clamp(2.25rem, 4vw, 4.25rem); font-weight: 620; line-height: 1.0
 .at-need li:nth-child(n+2), .at-poc li:nth-child(n+3), .at-beta li:nth-child(n+4) { border-color: var(--line); }
 .at-need li:nth-child(1), .at-poc li:nth-child(2), .at-beta li:nth-child(3), .at-ga li:nth-child(4) { color: var(--ink); font-weight: 650; }
 /* One stamp per stage, more solid the further the project has come: dashed, single ring, double ring, filled. */
-.stamp { position: relative; display: grid; flex: none; place-items: center; width: 7.5rem; height: 7.5rem; transform: rotate(-9deg); }
-.stamp svg { position: absolute; inset: 0; overflow: visible; fill: none; }
-.stamp circle, .stamp-tilde { stroke: var(--bronze); stroke-width: 1.25; }
-.stamp text { fill: var(--bronze); font-size: 10px; font-weight: 700; letter-spacing: .09em; text-anchor: middle; text-transform: uppercase; }
-.stamp .stamp-tilde { stroke-width: 2; stroke-linecap: round; }
-.tools .stamp-text { position: relative; max-width: 4.8rem; color: var(--bronze); font-size: .8125rem; font-weight: 750; line-height: 1.2; text-align: center; text-wrap: balance; }
-.stamp .stamp-edge { stroke-width: 2; }
-.stamp-need .stamp-edge { stroke-dasharray: 5 4.1; }
-.stamp-need .stamp-inner, .stamp-poc .stamp-inner { stroke: none; }
-.stamp.stamp-beta .stamp-edge, .stamp.stamp-ga .stamp-edge { stroke-width: 3.5; }
-.stamp-ga .stamp-edge { fill: var(--bronze); }
-.stamp-ga .stamp-inner { fill: var(--cream); }
-.stamp-ga text { fill: var(--cream); }
-.stamp-ga .stamp-tilde { stroke: var(--cream); }
+.tools .stamp { position: relative; display: grid; flex: none; place-content: center; justify-items: center; width: 6rem; height: 6rem; border: 2px solid var(--bronze); border-radius: 50%; color: var(--bronze); transform: rotate(9deg); }
+.stamp-text { max-width: 5.2rem; font-family: var(--serif); font-size: 1.22rem; font-style: italic; font-weight: 500; line-height: .95; text-align: center; text-wrap: balance; -webkit-text-stroke: .35px currentColor; }
+.stamp::after { content: ""; width: 1.5rem; height: .4rem; margin-top: .35rem; background: currentColor; mask: url("images/tilde.svg") center / contain no-repeat; }
+.tools .stamp-need { border-style: dashed; }
+.stamp-beta::before, .stamp-ga::before { content: ""; position: absolute; inset: 3px; border: 1px solid currentColor; border-radius: 50%; }
+.tools .stamp-ga { background: var(--bronze); color: var(--cream); }
 .tool-body dl { display: grid; gap: .9rem; margin: 1.4rem 0 .6rem; }
 .tool-body dt { margin-bottom: .15rem; font-size: .94rem; font-weight: 650; }
 .tool-body dd { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.6; }
