@@ -113,6 +113,16 @@
         "solution": "A course portal that keeps everything together, so instructors can reuse their plans and students can practise between classes.",
         "link": "Visit REMAINDR",
         "url": "https://remaindr.se/"
+      },
+      {
+        "id": "farstun",
+        "name": "Farstun",
+        "summary": "The portal for Swedish housing co-operatives.",
+        "problem": "Laundry bookings, notices in the stairwell and questions to the board easily end up in different places.",
+        "solution": "A portal that gathers everything about the building, so neighbours find what they need and the board has less to do. In Swedish.",
+        "stamp": "Ready to test",
+        "link": "Visit Farstun",
+        "url": "https://farstun.attilde.com/"
       }
     ],
     "feedback": {

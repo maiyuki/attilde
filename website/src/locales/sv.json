@@ -113,6 +113,16 @@
         "solution": "En kursportal som samlar allt, så att kursledaren kan återanvända sina upplägg och eleven kan repetera mellan passen.",
         "link": "Besök REMAINDR",
         "url": "https://remaindr.se/"
+      },
+      {
+        "id": "farstun",
+        "name": "Farstun",
+        "summary": "Portalen för bostadsrättsföreningar.",
+        "problem": "Tvättider, lappar i trappen och frågor till styrelsen hamnar lätt på olika ställen.",
+        "solution": "En portal som samlar allt om huset, så att grannarna hittar själva och styrelsen får mindre att göra.",
+        "stamp": "Redo att testas",
+        "link": "Besök Farstun",
+        "url": "https://farstun.attilde.com/"
       }
     ],
     "feedback": {

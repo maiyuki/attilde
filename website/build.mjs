@@ -45,6 +45,7 @@ for (const { lang, tools } of locales) {
     item.stageId = site.toolStages[item.id];
     item.stage = tools.stages[item.stageId];
     if (!item.stage) throw new Error(`${lang}.json: no valid stage for "${item.id}" in site.json`);
+    if (item.stamp) item.stage = { ...item.stage, stamp: item.stamp }; // a project can have its own stamp text
   }
 }
 

@@ -227,6 +227,15 @@ a.project-logo:hover { opacity: .85; }
 .not-found-body p { margin: .8rem 0 1.4rem; color: var(--soft); max-width: 30rem; }
 .not-found-body section + section { padding-top: 2.5rem; border-top: 1px solid var(--dark-line); }
 
+/* Three in a row when there is room. Otherwise an odd last card takes the whole row. */
+@media (min-width: 76rem) {
+  .tool-cards { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .tool-body { padding: 1.5rem; }
+  .tool-heading { min-height: 8.8rem; }
+}
+@media (max-width: 75.99rem) {
+  .tool-cards article:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
 @media (max-width: 70rem) {
   .hero { gap: 2rem; }
   .hero h1 { font-size: clamp(3rem, 6.3vw, 4.8rem); }
