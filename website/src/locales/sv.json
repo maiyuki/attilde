@@ -116,13 +116,13 @@
       },
       {
         "id": "farstun",
-        "name": "Farstun",
+        "name": "Porthem",
         "summary": "Portalen för bostadsrättsföreningar.",
         "problem": "Tvättider, lappar i trappen och frågor till styrelsen hamnar lätt på olika ställen.",
         "solution": "En portal som samlar allt om huset, så att grannarna hittar själva och styrelsen får mindre att göra.",
         "stamp": "Redo att testas",
-        "link": "Besök Farstun",
-        "url": "https://farstun.attilde.com/"
+        "link": "Besök Porthem",
+        "url": "https://porthem.com/"
       }
     ],
     "feedback": {

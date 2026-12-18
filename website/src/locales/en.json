@@ -116,13 +116,13 @@
       },
       {
         "id": "farstun",
-        "name": "Farstun",
+        "name": "Porthem",
         "summary": "The portal for Swedish housing co-operatives.",
         "problem": "Laundry bookings, notices in the stairwell and questions to the board easily end up in different places.",
         "solution": "A portal that gathers everything about the building, so neighbours find what they need and the board has less to do. In Swedish.",
         "stamp": "Ready to test",
-        "link": "Visit Farstun",
-        "url": "https://farstun.attilde.com/"
+        "link": "Visit Porthem",
+        "url": "https://porthem.com/"
       }
     ],
     "feedback": {
