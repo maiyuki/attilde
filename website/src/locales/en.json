@@ -119,16 +119,6 @@
         "value": "Instructors save a lot of time on admin and can teach more classes. Students practise between classes with material that takes up no space on their phones.",
         "link": "Visit REMAINDR",
         "url": "https://remaindr.se/"
-      },
-      {
-        "id": "holger",
-        "name": "Holger",
-        "summary": "A tool for inventory analysis for manufacturers and wholesalers.",
-        "problem": "Too much inventory ties up capital, and too little means items can run out.",
-        "solution": "Compares inventory levels with similar companies and shows which items to review first. In Swedish.",
-        "value": "The company gets an overview of the capital tied up and can judge whether it needs a review.",
-        "link": "Try Holger",
-        "url": "https://holger.attilde.com/"
       }
     ],
     "stages": {

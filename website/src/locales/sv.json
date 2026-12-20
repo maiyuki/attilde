@@ -119,16 +119,6 @@
         "value": "Kursledaren sparar mycket tid på administration och hinner hålla fler klasser. Eleverna övar mellan klasserna med material som inte tar plats i telefonen.",
         "link": "Besök REMAINDR",
         "url": "https://remaindr.se/"
-      },
-      {
-        "id": "holger",
-        "name": "Holger",
-        "summary": "Ett verktyg för lageranalys hos tillverkare och partihandlare.",
-        "problem": "Ett för stort lager binder kapital, och ett för litet gör att varor kan ta slut.",
-        "solution": "Jämför lagret med liknande företag och visar vilka artiklar som bör granskas först.",
-        "value": "Företaget får en översikt över det bundna kapitalet och kan bedöma om det behöver ses över.",
-        "link": "Testa Holger",
-        "url": "https://holger.attilde.com/"
       }
     ],
     "stages": {

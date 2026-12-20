@@ -224,9 +224,9 @@ a.project-logo:hover { opacity: .85; }
   .project-examples { row-gap: 0; }
   .project-examples article { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
 }
-/* Three in a row when there is room. Otherwise an odd last card takes the whole row. */
+/* Three in a row when there are three cards and room. Otherwise an odd last card takes the whole row. */
 @media (min-width: 76rem) {
-  .tool-cards { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .tool-cards:has(> article:nth-child(3)) { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
   .tool-body { padding: 1.5rem; }
 }
 @media (max-width: 75.99rem) {
