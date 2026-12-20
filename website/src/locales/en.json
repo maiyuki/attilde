@@ -27,7 +27,7 @@
   "hero": {
     "title": "AI and cloud",
     "titleAccent": "from idea to results.",
-    "text": "Attilde is an independent specialist consultancy in cloud and AI, based in Stockholm and working worldwide. It combines expertise in planning and technology with an understanding of each client’s business.",
+    "text": "Attilde is an independent specialist consultancy in AI and cloud, based in Stockholm and working worldwide. It combines expertise in planning and technology with an understanding of each client’s business.",
     "ctaServices": "View services",
     "ctaProjects": "View projects",
     "photoAlt": "Waterfront walkway and skyline in Stockholm",
@@ -61,18 +61,18 @@
     "intro": "Selected client work in cloud, automation and education.",
     "items": [
       {
+        "id": "delivery",
+        "sector": "Retail",
+        "title": "A new development platform where the business cannot stop",
+        "text": "Evaluation and introduction, based on business needs, frameworks, security and cost, among other things.",
+        "value": "The company gets a cost-effective development platform that is both more efficient and more secure than before."
+      },
+      {
         "id": "platform",
         "sector": "Automotive",
         "title": "A shared code platform for an entire group",
         "text": "The team took over the platform where the group’s development teams build, test and ship code, with security built into the workflow.",
-        "value": "The group’s development teams work on one platform, and security flaws can be found earlier."
-      },
-      {
-        "id": "delivery",
-        "sector": "Retail",
-        "title": "A new delivery toolchain where the business cannot stop",
-        "text": "A new platform for code and delivery, where availability matters around the clock.",
-        "value": "New features can be released without the business having to stop."
+        "value": "The group’s development teams work on a stable, reliable platform that can detect and fix faults by itself."
       },
       {
         "id": "course",
@@ -217,7 +217,7 @@
   },
   "contact": {
     "title": "Contact",
-    "note": "This form is for enquiries about engagements and feedback on the projects in Attilde Labs. Sales enquiries will not be answered.",
+    "note": "Describe what you need, and Attilde will get back to you with a suggested next step. Feedback on the Attilde Labs projects is also welcome. Sales enquiries will not be answered.",
     "name": "Name",
     "company": "Company (optional)",
     "email": "Email",

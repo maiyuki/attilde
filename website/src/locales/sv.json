@@ -27,7 +27,7 @@
   "hero": {
     "title": "AI och moln",
     "titleAccent": "från idé till resultat.",
-    "text": "Attilde är ett självständigt specialistbolag inom moln och AI, med bas i Stockholm och uppdrag globalt. Bolaget förenar kompetens inom planering och teknik med förståelse för kundens affär.",
+    "text": "Attilde är ett självständigt specialistbolag inom AI och moln, med bas i Stockholm och uppdrag globalt. Bolaget förenar kompetens inom planering och teknik med förståelse för kundens affär.",
     "ctaServices": "Se tjänster",
     "ctaProjects": "Se projekt",
     "photoAlt": "Gångstråk och stadssiluett vid vattnet i Stockholm",
@@ -61,18 +61,18 @@
     "intro": "Ett urval av arbete för kund inom moln, automation och utbildning.",
     "items": [
       {
+        "id": "delivery",
+        "sector": "Detaljhandel",
+        "title": "Ny utvecklingsplattform där verksamheten inte får stanna",
+        "text": "Utvärdering och införande, utifrån bland annat verksamhetens behov, ramverk, säkerhet och kostnad.",
+        "value": "Företaget får en prisvärd utvecklingsplattform, som är både effektivare och säkrare än tidigare."
+      },
+      {
         "id": "platform",
         "sector": "Fordonsindustri",
         "title": "Gemensam kodplattform för en hel koncern",
         "text": "Teamet tog över plattformen där koncernens utvecklingsteam bygger, testar och levererar kod, med säkerheten inbyggd i flödet.",
-        "value": "Koncernens utvecklingsteam arbetar på samma plattform, och säkerhetsbrister kan upptäckas tidigare."
-      },
-      {
-        "id": "delivery",
-        "sector": "Detaljhandel",
-        "title": "Ny leveranskedja där verksamheten inte får stanna",
-        "text": "En ny plattform för kod och leveranser, där tillgängligheten är avgörande dygnet runt.",
-        "value": "Nya funktioner kan släppas utan att verksamheten behöver stanna."
+        "value": "Koncernens utvecklingsteam arbetar på en stabil och tillförlitlig plattform, som själv kan upptäcka och åtgärda fel."
       },
       {
         "id": "course",
@@ -217,7 +217,7 @@
   },
   "contact": {
     "title": "Kontakt",
-    "note": "Formuläret är för förfrågningar om uppdrag och feedback på projekten i Attilde Labs. Säljförfrågningar besvaras inte.",
+    "note": "Berätta om ert behov, så återkommer Attilde med förslag på nästa steg. Feedback på projekten i Attilde Labs är också välkommen. Säljförfrågningar besvaras inte.",
     "name": "Namn",
     "company": "Företag (frivilligt)",
     "email": "E-post",
