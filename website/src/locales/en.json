@@ -70,7 +70,7 @@
       {
         "id": "platform",
         "sector": "Automotive",
-        "title": "A shared code platform for an entire group",
+        "title": "A shared development platform for an entire group",
         "text": "The team took over the platform where the group’s development teams build, test and ship code, with security built into the workflow.",
         "value": "The group’s development teams work on a stable, reliable platform that can detect and fix faults by itself."
       },

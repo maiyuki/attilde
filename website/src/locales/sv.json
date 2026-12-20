@@ -70,7 +70,7 @@
       {
         "id": "platform",
         "sector": "Fordonsindustri",
-        "title": "Gemensam kodplattform för en hel koncern",
+        "title": "Gemensam utvecklingsplattform för en hel koncern",
         "text": "Teamet tog över plattformen där koncernens utvecklingsteam bygger, testar och levererar kod, med säkerheten inbyggd i flödet.",
         "value": "Koncernens utvecklingsteam arbetar på en stabil och tillförlitlig plattform, som själv kan upptäcka och åtgärda fel."
       },
