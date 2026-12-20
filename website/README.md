@@ -23,8 +23,7 @@ dist/              genererad, checkas inte in
 2. Kör `npm run build` (eller `node build.mjs`). Inga beroenden behövs.
 
 Projektens stadie i Attilde Labs anges i `toolStages` i `src/site.json`: `need`, `poc`, `beta` eller `ga`.
-Stadiet styr både stämpeln och tidslinjen på båda språken. Stämplarnas text står under `tools.stages` i språkfilerna.
-Ett projekt kan ha en egen stämpeltext i fältet `stamp`, som Porthem: i beta men utan användare än.
+Stadiet styr tidslinjen på båda språken. Stadiernas namn står under `tools.stages` i språkfilerna.
 
 Bygget stoppar om språkfilerna inte har samma nycklar, så att ingen text saknas på något språk.
 Ett nytt språk läggs till som en ny fil i `src/locales/` med `"dir": "<kod>/"`.

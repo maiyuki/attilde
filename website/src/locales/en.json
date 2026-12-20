@@ -5,7 +5,7 @@
   "short": "EN",
   "flag": "flag-gb.svg",
   "meta": {
-    "title": "Attilde | Cloud and AI platforms from idea to production",
+    "title": "Attilde | AI and cloud, from idea to results",
     "description": "Attilde is based in Stockholm and works worldwide, providing technology advice, planning and hands-on implementation for AI and cloud."
   },
   "a11y": {
@@ -25,9 +25,9 @@
     "contact": "Contact"
   },
   "hero": {
-    "title": "Cloud and AI platforms",
-    "titleAccent": "from idea to production.",
-    "text": "Attilde is an independent specialist consultancy in AI and cloud, based in Stockholm and working worldwide. It helps organisations all the way, from choosing technology and planning the work to building, testing and deploying solutions.",
+    "title": "AI and cloud",
+    "titleAccent": "from idea to results.",
+    "text": "Attilde is an independent specialist consultancy in cloud and AI, based in Stockholm and working worldwide. It combines expertise in planning and technology with an understanding of each client’s business.",
     "ctaServices": "View services",
     "ctaProjects": "View projects",
     "photoAlt": "Waterfront walkway and skyline in Stockholm",
@@ -35,50 +35,54 @@
   },
   "services": {
     "title": "Services",
-    "intro": "Attilde advises, plans and builds, from choosing technology to a solution in production.",
+    "intro": "Attilde advises on, plans and builds technical solutions.",
     "items": [
       {
-        "id": "cloud",
-        "title": "Cloud infrastructure",
-        "text": "Environments on AWS and OpenStack, built as code, for developing, testing and running AI and other digital services."
+        "id": "advisory",
+        "title": "Technical advice",
+        "text": "Attilde maps your architecture against the needs of the business and the frameworks you have to meet, and recommends technical approaches."
       },
       {
-        "id": "devops",
-        "title": "DevOps and automation",
-        "text": "Automated testing and release workflows, and monitoring that catches problems early."
+        "id": "cloud",
+        "title": "Cloud and automation",
+        "text": "Attilde builds cloud solutions and automates manual steps, so that new digital services reach customers faster."
       },
       {
         "id": "ai",
-        "title": "AI in production",
-        "text": "Platforms where AI models and agents run securely, and AI tools that development teams can rely on."
+        "title": "AI for the business",
+        "text": "Attilde builds what is needed for AI to move from trials to real benefit in everyday work."
       }
     ],
-    "waysTitle": "How Attilde can help",
-    "waysText": "It can help you make a technical decision, support an existing platform or take responsibility for a defined piece of work. While something is being built, Attilde also runs it."
+    "waysTitle": "The value for you",
+    "waysText": "You get a solid basis for decisions, experienced expertise without having to recruit, or a finished solution with one clear owner."
   },
   "projects": {
     "title": "Projects",
-    "intro": "Selected client work in cloud infrastructure, DevOps and automation.",
+    "intro": "Selected client work in cloud, automation and education.",
     "items": [
       {
         "id": "platform",
         "sector": "Automotive",
         "title": "A shared code platform for an entire group",
-        "text": "The team took over the platform where the group’s development teams build and ship code, and introduced new AI tools step by step."
+        "text": "The team took over the platform where the group’s development teams build, test and ship code, with security built into the workflow.",
+        "value": "The group’s development teams work on one platform, and security flaws can be found earlier."
       },
       {
         "id": "delivery",
         "sector": "Retail",
-        "title": "A new delivery toolchain where operations cannot stop",
-        "text": "A new platform for code and delivery, where availability matters around the clock."
+        "title": "A new delivery toolchain where the business cannot stop",
+        "text": "A new platform for code and delivery, where availability matters around the clock.",
+        "value": "New features can be released without the business having to stop."
       },
       {
         "id": "course",
         "sector": "Vocational education",
         "title": "A hands-on course in virtualisation and cloud",
-        "text": "Teaching and exercises in a higher vocational course, together with other instructors."
+        "text": "Teaching and exercises in a higher vocational course, together with other instructors.",
+        "value": "Students learn technology used in real workplaces, and companies gain people with the skills they need."
       }
     ],
+    "valueLabel": "The value",
     "tech": {
       "title": "Selected technical areas",
       "items": [
@@ -88,56 +92,54 @@
         "Cloud architecture",
         "Container platforms",
         "Infrastructure as code",
-        "Operational monitoring"
+        "Monitoring"
       ]
     }
   },
   "tools": {
     "title": "Attilde Labs",
-    "intro": "Alongside advisory and technical work for clients, Attilde identifies areas that may need a solution built on technology, and runs its own projects around them.",
+    "intro": "Attilde identifies needs and pain points in different areas and uses technology to simplify things or create something new. Each idea is researched, tested and expanded if demand grows.",
     "items": [
       {
-        "id": "holger",
-        "name": "Holger",
-        "summary": "A tool for inventory analysis for manufacturers and wholesalers.",
-        "problem": "Too much inventory ties up capital, and too little means items can run out.",
-        "solution": "Compares inventory levels with similar companies and shows which items to review first. In Swedish.",
-        "link": "Try Holger",
-        "url": "https://holger.attilde.com/"
+        "id": "farstun",
+        "name": "Porthem",
+        "summary": "The portal for Swedish housing co-operatives.",
+        "problem": "Laundry bookings, notices in the stairwell and questions to the board easily end up in different places.",
+        "solution": "A portal that gathers everything about the building. An AI assistant that answers members’ and the board’s questions is on its way. In Swedish.",
+        "value": "Neighbours find the answers themselves, and the board frees up time for other things.",
+        "link": "Visit Porthem",
+        "url": "https://porthem.com/"
       },
       {
         "id": "remaindr",
         "name": "REMAINDR",
         "summary": "Training support for both instructor and student.",
         "problem": "Planning, course material and attendance easily end up in different tools.",
-        "solution": "A course portal that keeps everything together, so instructors can reuse their plans and students can practise between classes.",
+        "solution": "A course portal that gathers lesson plans, material and attendance. AI drafts instructions for the instructor to review.",
+        "value": "Instructors save a lot of time on admin and can teach more classes. Students practise between classes with material that takes up no space on their phones.",
         "link": "Visit REMAINDR",
         "url": "https://remaindr.se/"
       },
       {
-        "id": "farstun",
-        "name": "Porthem",
-        "summary": "The portal for Swedish housing co-operatives.",
-        "problem": "Laundry bookings, notices in the stairwell and questions to the board easily end up in different places.",
-        "solution": "A portal that gathers everything about the building, so neighbours find what they need and the board has less to do. In Swedish.",
-        "stamp": "Ready to test",
-        "link": "Visit Porthem",
-        "url": "https://porthem.com/"
+        "id": "holger",
+        "name": "Holger",
+        "summary": "A tool for inventory analysis for manufacturers and wholesalers.",
+        "problem": "Too much inventory ties up capital, and too little means items can run out.",
+        "solution": "Compares inventory levels with similar companies and shows which items to review first. In Swedish.",
+        "value": "The company gets an overview of the capital tied up and can judge whether it needs a review.",
+        "link": "Try Holger",
+        "url": "https://holger.attilde.com/"
       }
     ],
-    "feedback": {
-      "title": "Feedback is appreciated",
-      "text": "Try them out and share what works, what is missing and whether the solution is useful to you or someone else. If there is interest in taking a project further, Attilde plans the next step.",
-      "cta": "Give feedback"
-    },
     "stages": {
-      "need": { "label": "Need", "stamp": "Exploring the need" },
-      "poc": { "label": "Proof of concept", "stamp": "Ready to test" },
-      "beta": { "label": "Beta", "stamp": "Has users" },
-      "ga": { "label": "GA", "stamp": "Open to everyone" }
+      "need": "Need",
+      "poc": "Proof of concept",
+      "beta": "Beta",
+      "ga": "GA"
     },
     "problemLabel": "The problem",
-    "solutionLabel": "The solution"
+    "solutionLabel": "The solution",
+    "valueLabel": "The value"
   },
   "partners": {
     "title": "Partnerships",
@@ -149,7 +151,7 @@
     "eyebrow": "About Attilde",
     "title": "Mai runs Attilde",
     "paragraphs": [
-      "Mai is a senior IT consultant who combines advisory work with hands-on engineering, from architecture and planning to building and deploying solutions.",
+      "Mai is a senior IT consultant who combines advisory work with hands-on engineering, from architecture and planning to a finished solution.",
       "She also has experience teaching and developing hands-on exercises for higher vocational education.",
       "The name Attilde comes from the symbol <code>~</code>, which stands for the user’s home directory in the Linux terminal and other Unix systems."
     ],
@@ -159,7 +161,7 @@
       "summary": "More about Mai",
       "paragraphs": [
         "Mai has worked in many industries since her teens. That has given her a broad understanding of the challenges different organisations face.",
-        "It is also where her interest in building stable foundations comes from, so that others can keep doing what they are good at. It is something that brings her joy, and it led to cloud infrastructure, CI/CD, DevOps and technical advice.",
+        "It is also where her interest in building stable foundations comes from, so that others can keep doing what they are good at. It is something that brings her joy, and it led to cloud infrastructure, automation and technical advice.",
         "Most of her career has been about projects and delivery, in many different roles and industries. That brings an understanding of the bigger picture and humility towards the task, so clients get more than a typical IT consultant.",
         "The knowledge can be applied in many different industries, and what drives her is curiosity and the ability to think one step further."
       ],
@@ -224,19 +226,15 @@
     "topics": [
       {
         "id": "advisory",
-        "label": "Advisory and planning"
+        "label": "Technical advice"
       },
       {
         "id": "cloud",
-        "label": "Cloud infrastructure"
-      },
-      {
-        "id": "devops",
-        "label": "DevOps and automation"
+        "label": "Cloud and automation"
       },
       {
         "id": "ai",
-        "label": "AI in production"
+        "label": "AI for the business"
       },
       {
         "id": "labs",

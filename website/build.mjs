@@ -39,13 +39,12 @@ for (const locale of locales.slice(1)) {
   }
 }
 
-// Each Labs project gets its stage (track and stamp) from site.json: need, poc, beta or ga.
+// Each Labs project gets its stage from site.json: need, poc, beta or ga.
 for (const { lang, tools } of locales) {
   for (const item of tools.items) {
     item.stageId = site.toolStages[item.id];
     item.stage = tools.stages[item.stageId];
     if (!item.stage) throw new Error(`${lang}.json: no valid stage for "${item.id}" in site.json`);
-    if (item.stamp) item.stage = { ...item.stage, stamp: item.stamp }; // a project can have its own stamp text
   }
 }
 

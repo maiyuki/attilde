@@ -90,6 +90,7 @@
               <p class="project-sector">{{sector}}</p>
               <h3>{{title}}</h3>
               <p>{{text}}</p>
+              <dl class="project-value"><div><dt>{{projects.valueLabel}}</dt><dd>{{value}}</dd></div></dl>
             </article>
 {{/each}}
           </div>
@@ -115,31 +116,20 @@
             <article>
               <div class="tool-body">
                 <div class="tool-heading">
-                  <div>
-                    <h3>{{name}}</h3>
-                    <p class="tool-summary">{{summary}}</p>
-                  </div>
-                  <p class="stamp stamp-{{stageId}}">
-                    <span class="visually-hidden">{{stage.label}}:</span>
-                    <span class="stamp-text">{{stage.stamp}}</span>
-                  </p>
+                  <h3>{{name}}</h3>
+                  <p class="tool-summary">{{summary}}</p>
                 </div>
-                <ol class="tool-stages at-{{stageId}}" aria-hidden="true"><li>{{tools.stages.need.label}}</li><li>{{tools.stages.poc.label}}</li><li>{{tools.stages.beta.label}}</li><li>{{tools.stages.ga.label}}</li></ol>
+                <p class="visually-hidden">{{stage}}</p>
+                <ol class="tool-stages at-{{stageId}}" aria-hidden="true"><li>{{tools.stages.need}}</li><li>{{tools.stages.poc}}</li><li>{{tools.stages.beta}}</li><li>{{tools.stages.ga}}</li></ol>
                 <dl>
                   <div><dt>{{tools.problemLabel}}</dt><dd>{{problem}}</dd></div>
                   <div><dt>{{tools.solutionLabel}}</dt><dd>{{solution}}</dd></div>
+                  <div><dt>{{tools.valueLabel}}</dt><dd>{{value}}</dd></div>
                 </dl>
                 <a class="tool-link" href="{{url}}">{{link}}</a>
               </div>
             </article>
 {{/each}}
-          </div>
-          <div class="tool-feedback">
-            <div>
-              <h3>{{tools.feedback.title}}</h3>
-              <p>{{tools.feedback.text}}</p>
-            </div>
-            <a class="button button-main" href="#kontakt">{{tools.feedback.cta}}</a>
           </div>
         </div>
       </section>

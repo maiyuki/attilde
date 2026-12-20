@@ -5,7 +5,7 @@
   "short": "SV",
   "flag": "flag-se.svg",
   "meta": {
-    "title": "Attilde | Plattformar för moln och AI, från idé till drift",
+    "title": "Attilde | AI och moln, från idé till resultat",
     "description": "Attilde arbetar globalt med rådgivning, planering och praktiskt genomförande inom AI och moln, med bas i Stockholm."
   },
   "a11y": {
@@ -25,9 +25,9 @@
     "contact": "Kontakt"
   },
   "hero": {
-    "title": "Plattformar för moln och AI",
-    "titleAccent": "från idé till drift.",
-    "text": "Attilde är ett självständigt specialistbolag inom AI och moln, med bas i Stockholm och uppdrag globalt. Bolaget hjälper organisationer hela vägen, från teknikval och planering till att bygga, testa och driftsätta lösningar.",
+    "title": "AI och moln",
+    "titleAccent": "från idé till resultat.",
+    "text": "Attilde är ett självständigt specialistbolag inom moln och AI, med bas i Stockholm och uppdrag globalt. Bolaget förenar kompetens inom planering och teknik med förståelse för kundens affär.",
     "ctaServices": "Se tjänster",
     "ctaProjects": "Se projekt",
     "photoAlt": "Gångstråk och stadssiluett vid vattnet i Stockholm",
@@ -35,50 +35,54 @@
   },
   "services": {
     "title": "Tjänster",
-    "intro": "Attilde ger råd, planerar och bygger, från val av teknik till lösning i drift.",
+    "intro": "Attilde ger råd, planerar och bygger tekniska lösningar.",
     "items": [
       {
-        "id": "cloud",
-        "title": "Molninfrastruktur",
-        "text": "Miljöer på AWS och OpenStack, byggda som kod, för att utveckla, testa och köra AI och andra digitala tjänster."
+        "id": "advisory",
+        "title": "Teknisk rådgivning",
+        "text": "Attilde kartlägger er arkitektur utifrån verksamhetens behov och de ramverk ni ska följa, och rekommenderar tekniska vägval."
       },
       {
-        "id": "devops",
-        "title": "DevOps och automation",
-        "text": "Automatiserade flöden för test och lansering, och övervakning som hittar fel i tid."
+        "id": "cloud",
+        "title": "Moln och automation",
+        "text": "Attilde bygger molnlösningar och automatiserar manuella steg, så att nya digitala tjänster når kunderna snabbare."
       },
       {
         "id": "ai",
-        "title": "AI i drift",
-        "text": "Plattformar där AI-modeller och agenter körs säkert, och AI-verktyg som utvecklingsteamen kan lita på."
+        "title": "AI i verksamheten",
+        "text": "Attilde bygger det som behövs för att AI ska gå från test till verklig nytta i det dagliga arbetet."
       }
     ],
-    "waysTitle": "Så kan Attilde hjälpa till",
-    "waysText": "Bolaget kan hjälpa inför ett beslut, förstärka arbetet i en befintlig miljö eller ta ansvar för en avgränsad leverans. Medan något byggs sköter Attilde även driften."
+    "waysTitle": "Värdet för er",
+    "waysText": "Ni får ett tryggt underlag inför beslut, erfaren kompetens utan att behöva rekrytera, eller en färdig lösning med en tydlig ansvarig."
   },
   "projects": {
     "title": "Projekt",
-    "intro": "Ett urval av arbete för kund inom molninfrastruktur, DevOps och automation.",
+    "intro": "Ett urval av arbete för kund inom moln, automation och utbildning.",
     "items": [
       {
         "id": "platform",
         "sector": "Fordonsindustri",
         "title": "Gemensam kodplattform för en hel koncern",
-        "text": "Teamet tog över plattformen där koncernens utvecklingsteam bygger och levererar kod, och införde nya AI-verktyg steg för steg."
+        "text": "Teamet tog över plattformen där koncernens utvecklingsteam bygger, testar och levererar kod, med säkerheten inbyggd i flödet.",
+        "value": "Koncernens utvecklingsteam arbetar på samma plattform, och säkerhetsbrister kan upptäckas tidigare."
       },
       {
         "id": "delivery",
         "sector": "Detaljhandel",
-        "title": "Ny leveranskedja där driften inte får stanna",
-        "text": "En ny plattform för kod och leveranser, där tillgängligheten är avgörande dygnet runt."
+        "title": "Ny leveranskedja där verksamheten inte får stanna",
+        "text": "En ny plattform för kod och leveranser, där tillgängligheten är avgörande dygnet runt.",
+        "value": "Nya funktioner kan släppas utan att verksamheten behöver stanna."
       },
       {
         "id": "course",
         "sector": "Yrkesutbildning",
         "title": "Praktisk kurs i virtualisering och moln",
-        "text": "Undervisning och övningar i en yrkeshögskolekurs, tillsammans med andra utbildare."
+        "text": "Undervisning och övningar i en yrkeshögskolekurs, tillsammans med andra utbildare.",
+        "value": "De studerande lär sig teknik som används på riktigt, och företagen får medarbetare med den kompetens de behöver."
       }
     ],
+    "valueLabel": "Värdet",
     "tech": {
       "title": "Urval av teknikområden",
       "items": [
@@ -86,58 +90,56 @@
         "AI-infrastruktur",
         "Automatiserade leveranser (CI/CD)",
         "Containerplattformar",
-        "Driftövervakning",
         "Infrastruktur som kod",
-        "Molnarkitektur"
+        "Molnarkitektur",
+        "Övervakning"
       ]
     }
   },
   "tools": {
     "title": "Attilde Labs",
-    "intro": "Utöver rådgivning och tekniskt arbete hos kund identifierar Attilde områden som kan behöva en lösning med hjälp av teknik, och driver egna projekt kring dem.",
+    "intro": "Attilde identifierar behov och problem inom olika områden och använder teknik för att förenkla eller skapa något nytt. Varje idé undersöks, testas och byggs ut om efterfrågan växer.",
     "items": [
       {
-        "id": "holger",
-        "name": "Holger",
-        "summary": "Ett verktyg för lageranalys hos tillverkare och partihandlare.",
-        "problem": "Ett för stort lager binder kapital, och ett för litet gör att varor kan ta slut.",
-        "solution": "Jämför lagret med liknande företag och visar vilka artiklar som bör granskas först.",
-        "link": "Testa Holger",
-        "url": "https://holger.attilde.com/"
+        "id": "farstun",
+        "name": "Porthem",
+        "summary": "Portalen för bostadsrättsföreningar.",
+        "problem": "Tvättider, lappar i trappen och frågor till styrelsen hamnar lätt på olika ställen.",
+        "solution": "En portal som samlar allt om huset. En AI-assistent som svarar medlemmar och styrelse på föreningsfrågor är på väg.",
+        "value": "Grannarna hittar svaren själva, och styrelsen får tid över till annat.",
+        "link": "Besök Porthem",
+        "url": "https://porthem.com/"
       },
       {
         "id": "remaindr",
         "name": "REMAINDR",
         "summary": "Träningsassistans för både kursledare och elev.",
         "problem": "Planering, kursmaterial och närvaro hamnar lätt i olika verktyg.",
-        "solution": "En kursportal som samlar allt, så att kursledaren kan återanvända sina upplägg och eleven kan repetera mellan passen.",
+        "solution": "En kursportal som samlar lektionsplaner, material och närvaro. AI skriver utkast till instruktioner som kursledaren granskar.",
+        "value": "Kursledaren sparar mycket tid på administration och hinner hålla fler klasser. Eleverna övar mellan klasserna med material som inte tar plats i telefonen.",
         "link": "Besök REMAINDR",
         "url": "https://remaindr.se/"
       },
       {
-        "id": "farstun",
-        "name": "Porthem",
-        "summary": "Portalen för bostadsrättsföreningar.",
-        "problem": "Tvättider, lappar i trappen och frågor till styrelsen hamnar lätt på olika ställen.",
-        "solution": "En portal som samlar allt om huset, så att grannarna hittar själva och styrelsen får mindre att göra.",
-        "stamp": "Redo att testas",
-        "link": "Besök Porthem",
-        "url": "https://porthem.com/"
+        "id": "holger",
+        "name": "Holger",
+        "summary": "Ett verktyg för lageranalys hos tillverkare och partihandlare.",
+        "problem": "Ett för stort lager binder kapital, och ett för litet gör att varor kan ta slut.",
+        "solution": "Jämför lagret med liknande företag och visar vilka artiklar som bör granskas först.",
+        "value": "Företaget får en översikt över det bundna kapitalet och kan bedöma om det behöver ses över.",
+        "link": "Testa Holger",
+        "url": "https://holger.attilde.com/"
       }
     ],
-    "feedback": {
-      "title": "Feedback uppskattas",
-      "text": "Testa gärna och berätta vad som fungerar, vad som saknas och om lösningen är till nytta för dig eller någon annan. Finns det intresse för att ta ett projekt vidare planerar Attilde nästa steg.",
-      "cta": "Ge feedback"
-    },
     "stages": {
-      "need": { "label": "Behov", "stamp": "Behovet utforskas" },
-      "poc": { "label": "Proof of concept", "stamp": "Redo att testas" },
-      "beta": { "label": "Beta", "stamp": "Har användare" },
-      "ga": { "label": "GA", "stamp": "Öppen för alla" }
+      "need": "Behov",
+      "poc": "Proof of concept",
+      "beta": "Beta",
+      "ga": "GA"
     },
     "problemLabel": "Problemet",
-    "solutionLabel": "Lösningen"
+    "solutionLabel": "Lösningen",
+    "valueLabel": "Värdet"
   },
   "partners": {
     "title": "Samarbeten",
@@ -149,7 +151,7 @@
     "eyebrow": "Om Attilde",
     "title": "Mai driver Attilde",
     "paragraphs": [
-      "Mai är senior IT-konsult och kombinerar rådgivning med eget tekniskt arbete, från arkitektur och planering till att bygga och driftsätta lösningar.",
+      "Mai är senior IT-konsult och kombinerar rådgivning med eget tekniskt arbete, från arkitektur och planering till färdig lösning.",
       "Hon har också erfarenhet av att undervisa och ta fram praktiska övningar för yrkeshögskolor.",
       "Namnet Attilde kommer från tecknet <code>~</code>, som i Linux-terminalen och andra Unix-system står för användarens hemmapp."
     ],
@@ -159,7 +161,7 @@
       "summary": "Mer om Mai",
       "paragraphs": [
         "Mai har arbetat i många branscher sedan tonåren. Det har gett en bred förståelse för de utmaningar som olika verksamheter möter.",
-        "Därifrån kommer intresset för att bygga stabila grunder att stå på, så att andra kan fortsätta göra det de är bra på. Det är något som ger henne glädje, och det ledde vidare till molninfrastruktur, CI/CD, DevOps och teknisk rådgivning.",
+        "Därifrån kommer intresset för att bygga stabila grunder att stå på, så att andra kan fortsätta göra det de är bra på. Det är något som ger henne glädje, och det ledde vidare till molninfrastruktur, automation och teknisk rådgivning.",
         "Större delen av yrkeslivet har handlat om projekt och leveranser, i många olika roller och branscher. Det ger förståelse för helheten och ödmjukhet inför uppgiften, och kunderna får mer än en typisk IT-konsult.",
         "Kunskaperna går att använda i många olika branscher, och det är nyfikenheten och förmågan att tänka ett steg längre som driver henne."
       ],
@@ -224,19 +226,15 @@
     "topics": [
       {
         "id": "advisory",
-        "label": "Rådgivning och planering"
+        "label": "Teknisk rådgivning"
       },
       {
         "id": "cloud",
-        "label": "Molninfrastruktur"
-      },
-      {
-        "id": "devops",
-        "label": "DevOps och automation"
+        "label": "Moln och automation"
       },
       {
         "id": "ai",
-        "label": "AI i drift"
+        "label": "AI i verksamheten"
       },
       {
         "id": "labs",

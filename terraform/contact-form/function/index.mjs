@@ -7,8 +7,8 @@ const { RECIPIENT, SENDER, ALLOWED_ORIGINS } = process.env;
 const origins = ALLOWED_ORIGINS.split(",");
 const TOPICS = ["advisory", "cloud", "devops", "ai", "labs", "other"];
 const TOPIC_NAMES = {
-  advisory: "Rådgivning och planering", cloud: "Molninfrastruktur", devops: "DevOps och automation",
-  ai: "AI i drift", labs: "Attilde Labs", other: "Annat",
+  advisory: "Teknisk rådgivning", cloud: "Moln och automation", devops: "DevOps och automation",
+  ai: "AI i verksamheten", labs: "Attilde Labs", other: "Annat",
 };
 const MIN_SECONDS = 4; // nobody fills in the form faster than this
 const MAX_LINKS = 2; // sales spam is usually full of links
