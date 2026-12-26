@@ -98,15 +98,13 @@
   },
   "tools": {
     "title": "Attilde Labs",
-    "intro": "Attilde identifies needs and pain points in different areas and uses technology to simplify things or create something new. Each idea is researched, tested and expanded if demand grows.",
+    "intro": "Needs that Attilde explores and builds on if demand grows.",
     "items": [
       {
         "id": "farstun",
         "name": "Porthem",
         "summary": "The portal for Swedish housing co-operatives.",
-        "problem": "Laundry bookings, notices in the stairwell and questions to the board easily end up in different places.",
-        "solution": "A portal that gathers everything about the building. An AI assistant that answers members’ and the board’s questions is on its way. In Swedish.",
-        "value": "Neighbours find the answers themselves, and the board frees up time for other things.",
+        "description": "A portal that gathers everything about the building. An AI assistant that answers members’ and the board’s questions is on its way. In Swedish.",
         "link": "Visit Porthem",
         "url": "https://porthem.com/"
       },
@@ -114,22 +112,16 @@
         "id": "remaindr",
         "name": "REMAINDR",
         "summary": "Training support for both instructor and student.",
-        "problem": "Planning, course material and attendance easily end up in different tools.",
-        "solution": "A course portal that gathers lesson plans, material and attendance. AI drafts instructions for the instructor to review.",
-        "value": "Instructors save a lot of time on admin and can teach more classes. Students practise between classes with material that takes up no space on their phones.",
+        "description": "A course portal that gathers lesson plans, material and attendance. AI drafts instructions for the instructor to review.",
         "link": "Visit REMAINDR",
         "url": "https://remaindr.se/"
       }
     ],
     "stages": {
-      "need": "Need",
       "poc": "Proof of concept",
       "beta": "Beta",
       "ga": "GA"
-    },
-    "problemLabel": "The problem",
-    "solutionLabel": "The solution",
-    "valueLabel": "The value"
+    }
   },
   "partners": {
     "title": "Partnerships",

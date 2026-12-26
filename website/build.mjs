@@ -39,7 +39,7 @@ for (const locale of locales.slice(1)) {
   }
 }
 
-// Each Labs project gets its stage from site.json: need, poc, beta or ga.
+// Each Labs project gets its stage from site.json: poc, beta or ga.
 for (const { lang, tools } of locales) {
   for (const item of tools.items) {
     item.stageId = site.toolStages[item.id];

@@ -22,7 +22,7 @@ dist/              genererad, checkas inte in
 1. Ändra text i `src/locales/*.json`, struktur i `src/page.html` och design i `src/style.css`.
 2. Kör `npm run build` (eller `node build.mjs`). Inga beroenden behövs.
 
-Projektens stadie i Attilde Labs anges i `toolStages` i `src/site.json`: `need`, `poc`, `beta` eller `ga`.
+Projektens stadie i Attilde Labs anges i `toolStages` i `src/site.json`: `poc`, `beta` eller `ga`.
 Stadiet styr tidslinjen på båda språken. Stadiernas namn står under `tools.stages` i språkfilerna.
 
 Bygget stoppar om språkfilerna inte har samma nycklar, så att ingen text saknas på något språk.

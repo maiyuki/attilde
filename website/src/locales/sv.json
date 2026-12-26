@@ -98,15 +98,13 @@
   },
   "tools": {
     "title": "Attilde Labs",
-    "intro": "Attilde identifierar behov och problem inom olika områden och använder teknik för att förenkla eller skapa något nytt. Varje idé undersöks, testas och byggs ut om efterfrågan växer.",
+    "intro": "Behov som Attilde testar och bygger ut om efterfrågan växer.",
     "items": [
       {
         "id": "farstun",
         "name": "Porthem",
         "summary": "Portalen för bostadsrättsföreningar.",
-        "problem": "Tvättider, lappar i trappen och frågor till styrelsen hamnar lätt på olika ställen.",
-        "solution": "En portal som samlar allt om huset. En AI-assistent som svarar medlemmar och styrelse på föreningsfrågor är på väg.",
-        "value": "Grannarna hittar svaren själva, och styrelsen får tid över till annat.",
+        "description": "En portal som samlar allt om huset. En AI-assistent som svarar medlemmar och styrelse på föreningsfrågor är på väg.",
         "link": "Besök Porthem",
         "url": "https://porthem.com/"
       },
@@ -114,22 +112,16 @@
         "id": "remaindr",
         "name": "REMAINDR",
         "summary": "Träningsassistans för både kursledare och elev.",
-        "problem": "Planering, kursmaterial och närvaro hamnar lätt i olika verktyg.",
-        "solution": "En kursportal som samlar lektionsplaner, material och närvaro. AI skriver utkast till instruktioner som kursledaren granskar.",
-        "value": "Kursledaren sparar mycket tid på administration och hinner hålla fler klasser. Eleverna övar mellan klasserna med material som inte tar plats i telefonen.",
+        "description": "En kursportal som samlar lektionsplaner, material och närvaro. AI skriver utkast till instruktioner som kursledaren granskar.",
         "link": "Besök REMAINDR",
         "url": "https://remaindr.se/"
       }
     ],
     "stages": {
-      "need": "Behov",
       "poc": "Proof of concept",
       "beta": "Beta",
       "ga": "GA"
-    },
-    "problemLabel": "Problemet",
-    "solutionLabel": "Lösningen",
-    "valueLabel": "Värdet"
+    }
   },
   "partners": {
     "title": "Samarbeten",

@@ -116,16 +116,12 @@
             <article>
               <div class="tool-body">
                 <div class="tool-heading">
-                  <h3>{{name}}</h3>
+                  <h3><img class="logo-{{id}}" src="{{root}}images/labs-{{id}}.svg" alt="{{name}}"></h3>
                   <p class="tool-summary">{{summary}}</p>
                 </div>
                 <p class="visually-hidden">{{stage}}</p>
-                <ol class="tool-stages at-{{stageId}}" aria-hidden="true"><li>{{tools.stages.need}}</li><li>{{tools.stages.poc}}</li><li>{{tools.stages.beta}}</li><li>{{tools.stages.ga}}</li></ol>
-                <dl>
-                  <div><dt>{{tools.problemLabel}}</dt><dd>{{problem}}</dd></div>
-                  <div><dt>{{tools.solutionLabel}}</dt><dd>{{solution}}</dd></div>
-                  <div><dt>{{tools.valueLabel}}</dt><dd>{{value}}</dd></div>
-                </dl>
+                <ol class="tool-stages at-{{stageId}}" aria-hidden="true"><li>{{tools.stages.poc}}</li><li>{{tools.stages.beta}}</li><li>{{tools.stages.ga}}</li></ol>
+                <p class="tool-description">{{description}}</p>
                 <a class="tool-link" href="{{url}}">{{link}}</a>
               </div>
             </article>

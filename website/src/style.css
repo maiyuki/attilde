@@ -98,21 +98,20 @@ h2 { font-size: clamp(2.25rem, 4vw, 4.25rem); font-weight: 620; line-height: 1.0
 
 .tools { background: var(--cream); color: var(--ink); }
 .tools p { color: var(--muted); font-size: 1.0625rem; }
-.tools h3 { font-size: 1.35rem; font-weight: 640; line-height: 1.25; letter-spacing: -.03em; }
 .tool-cards { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 3vw, 2rem); }
 .tool-cards article { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 1rem; }
 .tool-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: clamp(1.25rem, 3vw, 2rem); }
-.tool-heading { width: 100%; min-height: 6rem; } /* room for a two-line summary, so the tracks line up */
-.tool-body h3 { margin-bottom: .3rem; font-size: 1.75rem; }
+.tool-heading { width: 100%; min-height: 6.3rem; } /* room for a two-line summary, so the tracks line up */
+.tool-body h3 { display: flex; align-items: center; height: 2.2rem; margin-bottom: .5rem; }
+.logo-farstun { width: auto; height: 2.2rem; }
+.logo-remaindr { width: auto; height: 1.2rem; }
 .tools .tool-summary { color: var(--ink); font-weight: 600; }
 /* The track shows how far the project has come: filled up to and including the current stage. */
-.tool-stages { display: grid; grid-template-columns: 1fr 1.9fr 1fr 1fr; gap: .4rem; width: 100%; margin: 1.4rem 0 0; padding: 0; list-style: none; color: var(--muted); font-size: .875rem; line-height: 1.35; }
+.tool-stages { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: .4rem; width: 100%; margin: 1.4rem 0 0; padding: 0; list-style: none; color: var(--muted); font-size: .875rem; line-height: 1.35; }
 .tool-stages li { padding-top: .5rem; border-top: 4px solid var(--bronze); }
-.at-need li:nth-child(n+2), .at-poc li:nth-child(n+3), .at-beta li:nth-child(n+4) { border-color: var(--line); }
-.at-need li:nth-child(1), .at-poc li:nth-child(2), .at-beta li:nth-child(3), .at-ga li:nth-child(4) { color: var(--ink); font-weight: 650; }
-.tool-body dl { display: grid; gap: .9rem; margin: 1.4rem 0 .6rem; }
-.tool-body dt { margin-bottom: .15rem; font-size: .94rem; font-weight: 650; }
-.tool-body dd { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.6; }
+.at-poc li:nth-child(n+2), .at-beta li:nth-child(n+3) { border-color: var(--line); }
+.at-poc li:nth-child(1), .at-beta li:nth-child(2), .at-ga li:nth-child(3) { color: var(--ink); font-weight: 650; }
+.tools .tool-description { margin: 1.4rem 0 .6rem; font-size: 1rem; }
 .tool-link { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: auto; padding-top: .6rem; color: var(--bronze); font-weight: 650; text-underline-offset: .25em; }
 .tool-link:hover { color: var(--ink); }
 
