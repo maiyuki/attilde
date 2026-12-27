@@ -189,7 +189,7 @@
     "facts": [
       {
         "year": "2017",
-        "label": "In IT since"
+        "label": "In technology since"
       },
       {
         "year": "2022",
@@ -241,6 +241,7 @@
     "link": "Go to the home page"
   },
   "footer": {
-    "orgNr": "Company no."
+    "orgNr": "Company no.",
+    "postal": "Postal address"
   }
 }

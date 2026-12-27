@@ -189,7 +189,7 @@
     "facts": [
       {
         "year": "2017",
-        "label": "Arbetar med IT sedan"
+        "label": "Inom teknik sedan"
       },
       {
         "year": "2022",
@@ -241,6 +241,7 @@
     "link": "Till startsidan"
   },
   "footer": {
-    "orgNr": "Org.nr"
+    "orgNr": "Org.nr",
+    "postal": "Postadress"
   }
 }
